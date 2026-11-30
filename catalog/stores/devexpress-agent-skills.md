@@ -2,22 +2,22 @@
 
 **Source:** [DevExpress/agent-skills](https://github.com/DevExpress/agent-skills)
 **Store trust:** 30/100
-**Signals:** maintenance 15 · adoption 5 · license 10 (MIT) · 69 stars · 2 contributors
-**Scanned ref:** `07b553f1ff51`
+**Signals:** maintenance 15 · adoption 5 · license 10 (MIT) · 70 stars · 2 contributors
+**Scanned ref:** `b6d1f053ada4`
 
 ## Plugins (9)
 
 | Trust | Plugin | Shape | Version | Description |
 | ---: | --- | --- | --- | --- |
-| 43 | [`dx-blazor`](https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-blazor) | mixed | 1.7.0 | DevExpress Blazor skills: AI Chat, charts, gauges, Grid, Treelist, Pivot Table, Scheduler, Combo Bo… |
-| 43 | [`dx-dashboard`](https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-dashboard) | mixed | 1.7.0 | DevExpress Dashboard skills: configure and register data sources (SQL, Object, Entity Framework, JS… |
-| 43 | [`dx-devextreme`](https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-devextreme) | mixed | 1.7.0 | DevExtreme skills: DataGrid, Scheduler, Form, Chat, Button, SelectBox, DateBox, CheckBox, NumberBox… |
-| 43 | [`dx-office-file-api`](https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-office-file-api) | mixed | 1.7.0 | DevExpress Office File API skills: Spreadsheet, Word Processing, legacy PDF, new PDF (CTP), Present… |
-| 43 | [`dx-reporting`](https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-reporting) | mixed | 1.7.0 | DevExpress XtraReports skills for .NET, ASP.NET Core, Blazor, WinForms, WPF, and Visual Studio desi… |
-| 43 | [`dx-vcl`](https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-vcl) | mixed | 1.7.0 | DevExpress VCL UI skills for Delphi and C++Builder (RAD Studio): data editors (ExpressEditors), too… |
-| 43 | [`dx-winforms`](https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-winforms) | mixed | 1.7.0 | DevExpress WinForms skills: Data Grid, Tree List, Pivot Grid, Property Grid, Charts, Scheduler, AI … |
-| 43 | [`dx-wpf`](https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-wpf) | mixed | 1.7.0 | DevExpress WPF skills: Data Grid, Tree List, Pivot Grid, Scheduler, Charts, Tab Control, Ribbon and… |
-| 43 | [`dx-xaf`](https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-xaf) | mixed | 1.7.0 | DevExpress XAF (eXpressApp Framework) skills: business model, business logic, controllers, views, e… |
+| 43 | [`dx-blazor`](https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-blazor) | mixed | 1.8.0 | DevExpress Blazor skills: AI Chat, charts, gauges, Grid, Treelist, Pivot Table, Scheduler, Combo Bo… |
+| 43 | [`dx-dashboard`](https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-dashboard) | mixed | 1.8.0 | DevExpress Dashboard skills: configure and register data sources (SQL, Object, Entity Framework, JS… |
+| 43 | [`dx-devextreme`](https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-devextreme) | mixed | 1.8.0 | DevExtreme skills: DataGrid, Scheduler, Form, Chat, Button, SelectBox, DateBox, CheckBox, NumberBox… |
+| 43 | [`dx-office-file-api`](https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-office-file-api) | mixed | 1.8.0 | DevExpress Office File API skills: Spreadsheet, Word Processing, legacy PDF, new PDF (CTP), Present… |
+| 43 | [`dx-reporting`](https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-reporting) | mixed | 1.8.0 | DevExpress XtraReports skills for .NET, ASP.NET Core, Blazor, WinForms, WPF, and Visual Studio desi… |
+| 43 | [`dx-vcl`](https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-vcl) | mixed | 1.8.0 | DevExpress VCL UI skills for Delphi and C++Builder (RAD Studio): data editors (ExpressEditors), too… |
+| 43 | [`dx-winforms`](https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-winforms) | mixed | 1.8.0 | DevExpress WinForms skills: Data Grid, Tree List, Pivot Grid, Property Grid, Charts, Scheduler, AI … |
+| 43 | [`dx-wpf`](https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-wpf) | mixed | 1.8.0 | DevExpress WPF skills: Data Grid, Tree List, Pivot Grid, Scheduler, Charts, Tab Control, Ribbon and… |
+| 43 | [`dx-xaf`](https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-xaf) | mixed | 1.8.0 | DevExpress XAF (eXpressApp Framework) skills: business model, business logic, controllers, views, e… |
 
 ---
-*Generated by `scripts/render-catalog.cjs` at 2026-11-23T22:22:47.594Z*
+*Generated by `scripts/render-catalog.cjs` at 2026-11-30T23:54:04.616Z*

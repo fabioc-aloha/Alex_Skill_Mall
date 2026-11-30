@@ -1,8 +1,8 @@
 {
   "store": "expo-skills",
   "source_repo": "https://github.com/expo/skills.git",
-  "generated_at": "2026-11-23T22:22:07.879Z",
-  "scanned_ref": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+  "generated_at": "2026-11-30T23:53:21.218Z",
+  "scanned_ref": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
   "provenance": false,
   "tier": "expo-official",
   "license": "MIT",
@@ -13,7 +13,7 @@
       "name": "eas-app-stores",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/eas-app-stores",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/eas-app-stores",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/eas-app-stores",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -42,7 +42,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -56,9 +56,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -67,7 +67,7 @@
       "name": "eas-hosting",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/eas-hosting",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/eas-hosting",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/eas-hosting",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -96,7 +96,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -110,9 +110,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -121,18 +121,18 @@
       "name": "eas-observe",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/eas-observe",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/eas-observe",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/eas-observe",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
         "raw": {
           "name": "eas-observe",
-          "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInteractiveMarker, the useObserve hook, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, user-defined events via `Observe.logEvent`, error reporting via ObserveErrorBoundary and `Observe.reportError`, native crash reporting, source map upload for symbolicated stack traces, and runtime config such as sampleRate and dispatchInDebug), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:session`, `observe:versions`, `observe:errors`, `observe:event`) or the Expo MCP `observe_*` tools, interpreting the resulting metrics (cold/warm launch, TTR, TTI, navigation cold/warm TTR, update download, and the TTI frameRate/device/network params for triaging slow startups), or shipping an Observe integration inside a third-party package.",
+          "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, ObserveInteractiveMarker, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, `Observe.logEvent` events, error reporting via ObserveErrorBoundary and `Observe.reportError`, native crashes, source map and iOS dSYM upload for symbolication, network traces, and config such as sampleRate, errorSampleRate and networkTraces), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:session`, `observe:versions`, `observe:errors`, `observe:traces`, `observe:trace`, `observe:event`) or the Expo MCP `observe_*` tools, interpreting the results (cold/warm launch, TTR, TTI, navigation TTR, update download, and the TTI frameRate/device/network params for slow startups), or shipping an Observe integration inside a third-party package.",
           "license": "MIT"
         },
         "standard": {
           "name": "eas-observe",
-          "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInteractiveMarker, the useObserve hook, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, user-defined events via `Observe.logEvent`, error reporting via ObserveErrorBoundary and `Observe.reportError`, native crash reporting, source map upload for symbolicated stack traces, and runtime config such as sampleRate and dispatchInDebug), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:session`, `observe:versions`, `observe:errors`, `observe:event`) or the Expo MCP `observe_*` tools, interpreting the resulting metrics (cold/warm launch, TTR, TTI, navigation cold/warm TTR, update download, and the TTI frameRate/device/network params for triaging slow startups), or shipping an Observe integration inside a third-party package.",
+          "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, ObserveInteractiveMarker, the Expo Router / React Navigation integrations for per-route metrics, the expo-image and Reanimated integrations, `Observe.logEvent` events, error reporting via ObserveErrorBoundary and `Observe.reportError`, native crashes, source map and iOS dSYM upload for symbolication, network traces, and config such as sampleRate, errorSampleRate and networkTraces), querying via the EAS CLI (`eas observe:metrics-summary`, `observe:metrics`, `observe:routes`, `observe:events`, `observe:session`, `observe:versions`, `observe:errors`, `observe:traces`, `observe:trace`, `observe:event`) or the Expo MCP `observe_*` tools, interpreting the results (cold/warm launch, TTR, TTI, navigation TTR, update download, and the TTI frameRate/device/network params for slow startups), or shipping an Observe integration inside a third-party package.",
           "version": null,
           "lastReviewed": null,
           "shape": "mixed"
@@ -150,7 +150,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -164,9 +164,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -175,7 +175,7 @@
       "name": "eas-simulator",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/eas-simulator",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/eas-simulator",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/eas-simulator",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -183,7 +183,7 @@
           "name": "eas-simulator",
           "description": "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator). Read before running any `eas simulator:*` commands - it has the current syntax and workflow. Use whenever the user needs a simulator they can't run locally - 'run my app on a cloud simulator', 'use eas simulator to run/install/screenshot my app', 'I'm on Linux/Cursor and need an iOS device', 'no sim on this box / headless CI', 'let an agent click through my app and screenshot it', 'test my dev build on a remote sim with live reload', 'stream a sim to my browser' - even when they don't say 'Expo Simulators', 'EAS Simulator', or 'cloud'. On a host WITHOUT a local simulator (Linux, CI, cloud sandbox) it's the default; on macOS, do NOT auto-trigger for a plain 'run on the simulator' - use it only for a cloud/remote/shareable sim, an iOS version they lack, or an agent-driven session. NOT for local sims (expo run:ios, Xcode, Android Studio), EAS Build/Update, web preview, or physical devices.",
           "license": "MIT",
-          "allowed-tools": "Bash(npx *eas-cli@*), Bash(npx *agent-device@*), Bash(npx expo *), Bash(eas *), Bash(expo *), Bash(xcodebuild*), Bash(pod*), Bash(argent *), Bash(ffmpeg*)"
+          "allowed-tools": "Bash(npx *eas-cli@*), Bash(npx *agent-device@*), Bash(xcodebuild*), Bash(pod*), Bash(argent *), Bash(ffmpeg*), Bash(npx --yes @expo/agent-cli@latest *)"
         },
         "standard": {
           "name": "eas-simulator",
@@ -197,13 +197,11 @@
           "tools": [
             "Bash(npx *eas-cli@*)",
             "Bash(npx *agent-device@*)",
-            "Bash(npx expo *)",
-            "Bash(eas *)",
-            "Bash(expo *)",
             "Bash(xcodebuild*)",
             "Bash(pod*)",
             "Bash(argent *)",
-            "Bash(ffmpeg*)"
+            "Bash(ffmpeg*)",
+            "Bash(npx --yes @expo/agent-cli@latest *)"
           ],
           "mode": null,
           "category": null,
@@ -215,7 +213,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -229,9 +227,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -240,7 +238,7 @@
       "name": "eas-update",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/eas-update",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/eas-update",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/eas-update",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -248,7 +246,7 @@
           "name": "eas-update",
           "description": "Configure and use EAS Update for over-the-air JavaScript and asset updates with expo-updates and EAS CLI. Use when setting up OTA updates, configuring branches/channels/runtime versions, publishing to preview/staging/production, testing updates, or debugging why an installed build still shows old code. Load for TestFlight, preview, or production updates that do not appear, including questions about cold launches or reopening the app. Not for update health metrics; use eas-update-insights for adoption, crashes, and rollout monitoring.",
           "license": "MIT",
-          "allowed-tools": "Bash(npx expo *), Bash(npx *eas-cli@*), Bash(eas *)"
+          "allowed-tools": "Bash(npx *eas-cli@*), Bash(npx --yes @expo/agent-cli@latest *)"
         },
         "standard": {
           "name": "eas-update",
@@ -260,9 +258,8 @@
         "extended": {
           "applyTo": null,
           "tools": [
-            "Bash(npx expo *)",
             "Bash(npx *eas-cli@*)",
-            "Bash(eas *)"
+            "Bash(npx --yes @expo/agent-cli@latest *)"
           ],
           "mode": null,
           "category": null,
@@ -274,7 +271,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -288,9 +285,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -299,7 +296,7 @@
       "name": "eas-update-insights",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/eas-update-insights",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/eas-update-insights",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/eas-update-insights",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -307,7 +304,7 @@
           "name": "eas-update-insights",
           "description": "Check the health of published EAS Update: crash rates, install/launch counts, unique users, payload size, and the split between embedded and OTA users per channel. Use when the user asks how an update is performing, whether a rollout is healthy, how many users are on the embedded build vs OTA, or wants to gate CI on update health.",
           "license": "MIT",
-          "allowed-tools": "Bash(eas *)"
+          "allowed-tools": "Bash(npx --yes eas-cli@latest *), Bash(npx --yes @expo/agent-cli@latest *)"
         },
         "standard": {
           "name": "eas-update-insights",
@@ -319,7 +316,8 @@
         "extended": {
           "applyTo": null,
           "tools": [
-            "Bash(eas *)"
+            "Bash(npx --yes eas-cli@latest *)",
+            "Bash(npx --yes @expo/agent-cli@latest *)"
           ],
           "mode": null,
           "category": null,
@@ -331,7 +329,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -345,9 +343,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -356,14 +354,14 @@
       "name": "eas-workflows",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/eas-workflows",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/eas-workflows",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/eas-workflows",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
         "raw": {
           "name": "eas-workflows",
           "description": "Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/, or wants help with EAS build pipelines or deployment automation.",
-          "allowed-tools": "Read,Write,Bash(node:*),Bash(npx *eas-cli@*)",
+          "allowed-tools": "Read,Write,Bash(node:*),Bash(npx *eas-cli@*),Bash(npx --yes @expo/agent-cli@latest *)",
           "license": "MIT License"
         },
         "standard": {
@@ -379,7 +377,8 @@
             "Read",
             "Write",
             "Bash(node:*)",
-            "Bash(npx *eas-cli@*)"
+            "Bash(npx *eas-cli@*)",
+            "Bash(npx --yes @expo/agent-cli@latest *)"
           ],
           "mode": null,
           "category": null,
@@ -391,7 +390,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -405,9 +404,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -416,7 +415,7 @@
       "name": "expo-animation",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-animation",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-animation",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-animation",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -445,7 +444,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -459,9 +458,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -470,7 +469,7 @@
       "name": "expo-app-clip",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-app-clip",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-app-clip",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-app-clip",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -498,7 +497,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -512,9 +511,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -523,7 +522,7 @@
       "name": "expo-brownfield",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-brownfield",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-brownfield",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-brownfield",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -551,7 +550,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -565,9 +564,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -576,7 +575,7 @@
       "name": "expo-data-fetching",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-data-fetching",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-data-fetching",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-data-fetching",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -605,7 +604,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -619,9 +618,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -630,7 +629,7 @@
       "name": "expo-design-system",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-design-system",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-design-system",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-design-system",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -659,7 +658,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -673,9 +672,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -684,7 +683,7 @@
       "name": "expo-dev-client",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-dev-client",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-dev-client",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-dev-client",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -713,7 +712,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -727,9 +726,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -738,7 +737,7 @@
       "name": "expo-dom",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-dom",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-dom",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-dom",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -767,7 +766,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -781,9 +780,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -792,19 +791,19 @@
       "name": "expo-examples",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-examples",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-examples",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-examples",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
         "raw": {
           "name": "expo-examples",
-          "description": "Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). Use when integrating a third-party library or service into an existing Expo app and you want the canonical, version-matched pattern to adapt, or when scaffolding a new project from one with `npx create-expo --example`.",
-          "allowed-tools": "Read,Bash(gh api:*),Bash(git clone:*),Bash(npx create-expo:*),Bash(npx degit:*),Bash(bun create:*)",
+          "description": "Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). Use when integrating a third-party library or service into an existing Expo app and you want the canonical, version-matched pattern to adapt, or when scaffolding a new project from one with the agent CLI's `new --example`.",
+          "allowed-tools": "Read,Bash(gh api:*),Bash(git clone:*),Bash(npx degit:*),Bash(npx --yes @expo/agent-cli@latest *)",
           "license": "MIT"
         },
         "standard": {
           "name": "expo-examples",
-          "description": "Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). Use when integrating a third-party library or service into an existing Expo app and you want the canonical, version-matched pattern to adapt, or when scaffolding a new project from one with `npx create-expo --example`.",
+          "description": "Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, Skia, NativeWind, and more). Use when integrating a third-party library or service into an existing Expo app and you want the canonical, version-matched pattern to adapt, or when scaffolding a new project from one with the agent CLI's `new --example`.",
           "version": null,
           "lastReviewed": null,
           "shape": "mixed"
@@ -815,9 +814,8 @@
             "Read",
             "Bash(gh api:*)",
             "Bash(git clone:*)",
-            "Bash(npx create-expo:*)",
             "Bash(npx degit:*)",
-            "Bash(bun create:*)"
+            "Bash(npx --yes @expo/agent-cli@latest *)"
           ],
           "mode": null,
           "category": null,
@@ -829,7 +827,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -843,9 +841,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -854,7 +852,7 @@
       "name": "expo-module",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-module",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-module",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-module",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -883,7 +881,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -897,9 +895,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -908,7 +906,7 @@
       "name": "expo-native-ui",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-native-ui",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-native-ui",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-native-ui",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -937,7 +935,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -951,9 +949,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -962,7 +960,7 @@
       "name": "expo-overview",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-overview",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-overview",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-overview",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -991,7 +989,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -1005,9 +1003,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -1016,7 +1014,7 @@
       "name": "expo-project-structure",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-project-structure",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-project-structure",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-project-structure",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1045,7 +1043,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -1059,9 +1057,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -1070,7 +1068,7 @@
       "name": "expo-router",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-router",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-router",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-router",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1099,7 +1097,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -1113,9 +1111,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -1124,7 +1122,7 @@
       "name": "expo-ui",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-ui",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-ui",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-ui",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1132,7 +1130,7 @@
           "name": "expo-ui",
           "description": "Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android. Default to @expo/ui for sheets (BottomSheet), pickers, sliders, toggles, menus, and grouped-form sections — do NOT reach for Reanimated, @gorhom/bottom-sheet, or RN built-in Picker/Switch; use @expo/ui instead. Fall back to RN built-ins only when @expo/ui is missing the component. NOTE: @expo/ui List renders native grouped rows like an iOS Settings screen — it is NOT a virtualized list; use FlatList/FlashList for large datasets. Covers universal components (Host, Column, Row, Button, Text, List, BottomSheet, FieldGroup, Switch, Slider, Picker, Menu), drop-in replacements for RN community libraries, and platform-specific SwiftUI/Jetpack Compose trees. Not for Expo Router navigation, Reanimated, or data fetching.",
           "license": "MIT",
-          "allowed-tools": "Bash(node *expo-ui/scripts/list-components.js *)"
+          "allowed-tools": "Bash(node *expo-ui/scripts/list-components.js *), Bash(npx --yes @expo/agent-cli@latest *)"
         },
         "standard": {
           "name": "expo-ui",
@@ -1144,7 +1142,8 @@
         "extended": {
           "applyTo": null,
           "tools": [
-            "Bash(node *expo-ui/scripts/list-components.js *)"
+            "Bash(node *expo-ui/scripts/list-components.js *)",
+            "Bash(npx --yes @expo/agent-cli@latest *)"
           ],
           "mode": null,
           "category": null,
@@ -1156,7 +1155,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -1170,9 +1169,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -1181,7 +1180,7 @@
       "name": "expo-upgrade",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-upgrade",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-upgrade",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-upgrade",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1210,7 +1209,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -1224,9 +1223,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -1235,7 +1234,7 @@
       "name": "expo-web-to-native",
       "shape": "mixed",
       "source_path": "plugins/expo/skills/expo-web-to-native",
-      "source_url": "https://github.com/expo/skills/tree/88d9bd79f3fa8452a778fbac65bae162c0b32ce4/plugins/expo/skills/expo-web-to-native",
+      "source_url": "https://github.com/expo/skills/tree/7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e/plugins/expo/skills/expo-web-to-native",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1264,7 +1263,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "88d9bd79f3fa8452a778fbac65bae162c0b32ce4",
+        "default_sha": "7d742fe8982af529bcf0cb7dbeedf8d03c66cd3e",
         "tags": []
       },
       "trust_score": 40,
@@ -1278,9 +1277,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "MIT",
-          "stars": 4224,
-          "contributors": 31,
-          "last_commit": "2026-11-21T20:13:34Z",
+          "stars": 4264,
+          "contributors": 32,
+          "last_commit": "2026-11-30T21:58:21Z",
           "archived": false
         }
       }
@@ -1294,9 +1293,9 @@
       "adoption": 10,
       "license": 10,
       "license_name": "MIT",
-      "stars": 4224,
-      "contributors": 31,
-      "last_commit": "2026-11-21T20:13:34Z",
+      "stars": 4264,
+      "contributors": 32,
+      "last_commit": "2026-11-30T21:58:21Z",
       "archived": false
     }
   }

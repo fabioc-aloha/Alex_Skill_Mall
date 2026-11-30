@@ -1,8 +1,8 @@
 {
   "store": "devexpress-agent-skills",
   "source_repo": "https://github.com/DevExpress/agent-skills.git",
-  "generated_at": "2026-11-16T20:49:29.584Z",
-  "scanned_ref": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+  "generated_at": "2026-11-30T23:53:21.196Z",
+  "scanned_ref": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
   "provenance": false,
   "tier": "devexpress-official",
   "license": "MIT",
@@ -13,14 +13,14 @@
       "name": "dx-blazor",
       "shape": "mixed",
       "source_path": "plugins/dx-blazor",
-      "source_url": "https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-blazor",
+      "source_url": "https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-blazor",
       "readme_excerpt": "This plugin contains AI agent skills for [DevExpress Blazor Components](https://www.devexpress.com/blazor/) (UI component library for the Microsoft Blazor framework).",
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
           "name": "dx-blazor",
           "description": "DevExpress Blazor skills: AI Chat, charts, gauges, Grid, Treelist, Pivot Table, Scheduler, Combo Box, Ribbon, and Toolbar.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "license": "MIT",
           "author": {
             "name": "DevExpress",
@@ -50,7 +50,7 @@
         "standard": {
           "name": "dx-blazor",
           "description": "DevExpress Blazor skills: AI Chat, charts, gauges, Grid, Treelist, Pivot Table, Scheduler, Combo Box, Ribbon, and Toolbar.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "lastReviewed": null,
           "shape": "mixed"
         },
@@ -78,8 +78,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+        "default_sha": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
         "tags": [
+          "1.8.0",
           "1.7.0",
           "1.6.0",
           "1.5.0",
@@ -100,9 +101,9 @@
           "adoption": 5,
           "license": 10,
           "license_name": "MIT",
-          "stars": 69,
+          "stars": 70,
           "contributors": 2,
-          "last_commit": "2026-11-11T06:41:45Z",
+          "last_commit": "2026-11-24T10:34:48Z",
           "archived": false
         }
       }
@@ -111,14 +112,14 @@
       "name": "dx-dashboard",
       "shape": "mixed",
       "source_path": "plugins/dx-dashboard",
-      "source_url": "https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-dashboard",
+      "source_url": "https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-dashboard",
       "readme_excerpt": "This plugin contains AI agent skills for [DevExpress BI Dashboard](https://www.devexpress.com/products/net/dashboard/) (a component for building interactive analytical dashboards in ASP.NET Core, Blaz",
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
           "name": "dx-dashboard",
           "description": "DevExpress Dashboard skills: configure and register data sources (SQL, Object, Entity Framework, JSON, MongoDB, Excel, OLAP, XPO, Federation) in code, create and bind dashboard parameters, and export dashboards to PDF, Image, or Excel for ASP.NET Core, Blazor, WinForms, and WPF.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "license": "MIT",
           "author": {
             "name": "DevExpress",
@@ -150,7 +151,7 @@
         "standard": {
           "name": "dx-dashboard",
           "description": "DevExpress Dashboard skills: configure and register data sources (SQL, Object, Entity Framework, JSON, MongoDB, Excel, OLAP, XPO, Federation) in code, create and bind dashboard parameters, and export dashboards to PDF, Image, or Excel for ASP.NET Core, Blazor, WinForms, and WPF.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "lastReviewed": null,
           "shape": "mixed"
         },
@@ -180,8 +181,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+        "default_sha": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
         "tags": [
+          "1.8.0",
           "1.7.0",
           "1.6.0",
           "1.5.0",
@@ -202,9 +204,9 @@
           "adoption": 5,
           "license": 10,
           "license_name": "MIT",
-          "stars": 69,
+          "stars": 70,
           "contributors": 2,
-          "last_commit": "2026-11-11T06:41:45Z",
+          "last_commit": "2026-11-24T10:34:48Z",
           "archived": false
         }
       }
@@ -213,14 +215,14 @@
       "name": "dx-devextreme",
       "shape": "mixed",
       "source_path": "plugins/dx-devextreme",
-      "source_url": "https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-devextreme",
+      "source_url": "https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-devextreme",
       "readme_excerpt": "This plugin contains AI agent skills for [DevExtreme](https://js.devexpress.com/) and [DevExtreme-based ASP.NET Core Controls](https://docs.devexpress.com/AspNetCore/400263/devextreme-based-controls).",
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
           "name": "dx-devextreme",
           "description": "DevExtreme skills: DataGrid, Scheduler, Form, Chat, Button, SelectBox, DateBox, CheckBox, NumberBox, TextBox, TextArea, DataSource, and Theming for Angular, React, Vue, jQuery, and ASP.NET Core Controls.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "license": "MIT",
           "author": {
             "name": "DevExpress",
@@ -254,7 +256,7 @@
         "standard": {
           "name": "dx-devextreme",
           "description": "DevExtreme skills: DataGrid, Scheduler, Form, Chat, Button, SelectBox, DateBox, CheckBox, NumberBox, TextBox, TextArea, DataSource, and Theming for Angular, React, Vue, jQuery, and ASP.NET Core Controls.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "lastReviewed": null,
           "shape": "mixed"
         },
@@ -286,8 +288,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+        "default_sha": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
         "tags": [
+          "1.8.0",
           "1.7.0",
           "1.6.0",
           "1.5.0",
@@ -308,9 +311,9 @@
           "adoption": 5,
           "license": 10,
           "license_name": "MIT",
-          "stars": 69,
+          "stars": 70,
           "contributors": 2,
-          "last_commit": "2026-11-11T06:41:45Z",
+          "last_commit": "2026-11-24T10:34:48Z",
           "archived": false
         }
       }
@@ -319,14 +322,14 @@
       "name": "dx-office-file-api",
       "shape": "mixed",
       "source_path": "plugins/dx-office-file-api",
-      "source_url": "https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-office-file-api",
+      "source_url": "https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-office-file-api",
       "readme_excerpt": "This plugin contains AI agent skills for [DevExpress Office & PDF File API](https://www.devexpress.com/products/net/office-file-api/) (AI-powered .NET library that allows you to generate, edit, and co",
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
           "name": "dx-office-file-api",
           "description": "DevExpress Office File API skills: Spreadsheet, Word Processing, legacy PDF, new PDF (CTP), Presentation, Barcode, Unit Conversion, Excel Export, Zip, and AI-Powered Extensions for headless .NET document automation.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "license": "MIT",
           "author": {
             "name": "DevExpress",
@@ -358,7 +361,7 @@
         "standard": {
           "name": "dx-office-file-api",
           "description": "DevExpress Office File API skills: Spreadsheet, Word Processing, legacy PDF, new PDF (CTP), Presentation, Barcode, Unit Conversion, Excel Export, Zip, and AI-Powered Extensions for headless .NET document automation.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "lastReviewed": null,
           "shape": "mixed"
         },
@@ -388,8 +391,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+        "default_sha": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
         "tags": [
+          "1.8.0",
           "1.7.0",
           "1.6.0",
           "1.5.0",
@@ -410,9 +414,9 @@
           "adoption": 5,
           "license": 10,
           "license_name": "MIT",
-          "stars": 69,
+          "stars": 70,
           "contributors": 2,
-          "last_commit": "2026-11-11T06:41:45Z",
+          "last_commit": "2026-11-24T10:34:48Z",
           "archived": false
         }
       }
@@ -421,14 +425,14 @@
       "name": "dx-reporting",
       "shape": "mixed",
       "source_path": "plugins/dx-reporting",
-      "source_url": "https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-reporting",
+      "source_url": "https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-reporting",
       "readme_excerpt": "This plugin contains AI agent skills for [DevExpress Reports](https://www.devexpress.com/products/net/reporting/) (a feature-complete reporting platform that ships with an intuitive IDE-integrated Rep",
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
           "name": "dx-reporting",
           "description": "DevExpress XtraReports skills for .NET, ASP.NET Core, Blazor, WinForms, WPF, and Visual Studio designer code patterns: runtime report creation, web and desktop viewer/designer integration, safe *.Designer.cs edits, report storage, customization, and export (PDF, XLSX, DOCX, and more).",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "license": "MIT",
           "author": {
             "name": "DevExpress",
@@ -461,7 +465,7 @@
         "standard": {
           "name": "dx-reporting",
           "description": "DevExpress XtraReports skills for .NET, ASP.NET Core, Blazor, WinForms, WPF, and Visual Studio designer code patterns: runtime report creation, web and desktop viewer/designer integration, safe *.Designer.cs edits, report storage, customization, and export (PDF, XLSX, DOCX, and more).",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "lastReviewed": null,
           "shape": "mixed"
         },
@@ -489,8 +493,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+        "default_sha": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
         "tags": [
+          "1.8.0",
           "1.7.0",
           "1.6.0",
           "1.5.0",
@@ -511,9 +516,9 @@
           "adoption": 5,
           "license": 10,
           "license_name": "MIT",
-          "stars": 69,
+          "stars": 70,
           "contributors": 2,
-          "last_commit": "2026-11-11T06:41:45Z",
+          "last_commit": "2026-11-24T10:34:48Z",
           "archived": false
         }
       }
@@ -522,14 +527,14 @@
       "name": "dx-vcl",
       "shape": "mixed",
       "source_path": "plugins/dx-vcl",
-      "source_url": "https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-vcl",
+      "source_url": "https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-vcl",
       "readme_excerpt": "This plugin contains AI agent skills for [DevExpress VCL Components](https://www.devexpress.com/products/vcl/). These skills equip AI coding assistants with verified component knowledge, valid DFM str",
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
           "name": "dx-vcl",
-          "description": "DevExpress VCL UI skills for Delphi and C++Builder (RAD Studio): data editors (ExpressEditors), toolbars/Ribbon/status bar (ExpressBars), grouped navigation bars (ExpressNavBar), dockable panels (ExpressDockingLibrary), adaptive form layout (ExpressLayoutControl), tabbed pages (ExpressPageControl), tile dashboards (ExpressTileControl), cross-cutting appearance customization (skins, palettes, high DPI), Icon Library icons for Ribbons/toolbars/buttons (find and embed SVG icons in .dfm files), data grids (ExpressQuantumGrid), tree lists (ExpressQuantumTreeList), vertical/property grids (ExpressVerticalGrid), pivot/cross-tab grids (ExpressPivotGrid), the shared unbound/provider/server-mode data-binding layer (ExpressDataController), and reports with the web-based Report Viewer/Designer (ExpressReports).",
-          "version": "1.7.0",
+          "description": "DevExpress VCL UI skills for Delphi and C++Builder (RAD Studio): data editors (ExpressEditors), toolbars/Ribbon/status bar (ExpressBars), grouped navigation bars (ExpressNavBar), dockable panels (ExpressDockingLibrary), adaptive form layout (ExpressLayoutControl), tabbed pages (ExpressPageControl), tile dashboards (ExpressTileControl), cross-cutting appearance customization (skins, palettes, high DPI), Icon Library icons for Ribbons/toolbars/buttons (find and embed SVG icons in .dfm files), data grids (ExpressQuantumGrid), tree lists (ExpressQuantumTreeList), vertical/property grids (ExpressVerticalGrid), pivot/cross-tab grids (ExpressPivotGrid), the shared unbound/provider/server-mode data-binding layer (ExpressDataController), reports with the web-based Report Viewer/Designer (ExpressReports), and BI dashboards with the web-based Dashboard Viewer/Designer (ExpressDashboards).",
+          "version": "1.8.0",
           "license": "MIT",
           "author": {
             "name": "DevExpress",
@@ -857,6 +862,13 @@
             "TdxBackendInMemoryJSONConnection",
             "TdxBackendDataSetJSONConnection",
             "WebView2",
+            "dashboards",
+            "BI dashboard",
+            "dashboard viewer",
+            "dashboard designer",
+            "ExpressDashboards",
+            "TdxDashboardControl",
+            "TdxDashboard",
             "skills"
           ],
           "mcpServers": {
@@ -868,8 +880,8 @@
         },
         "standard": {
           "name": "dx-vcl",
-          "description": "DevExpress VCL UI skills for Delphi and C++Builder (RAD Studio): data editors (ExpressEditors), toolbars/Ribbon/status bar (ExpressBars), grouped navigation bars (ExpressNavBar), dockable panels (ExpressDockingLibrary), adaptive form layout (ExpressLayoutControl), tabbed pages (ExpressPageControl), tile dashboards (ExpressTileControl), cross-cutting appearance customization (skins, palettes, high DPI), Icon Library icons for Ribbons/toolbars/buttons (find and embed SVG icons in .dfm files), data grids (ExpressQuantumGrid), tree lists (ExpressQuantumTreeList), vertical/property grids (ExpressVerticalGrid), pivot/cross-tab grids (ExpressPivotGrid), the shared unbound/provider/server-mode data-binding layer (ExpressDataController), and reports with the web-based Report Viewer/Designer (ExpressReports).",
-          "version": "1.7.0",
+          "description": "DevExpress VCL UI skills for Delphi and C++Builder (RAD Studio): data editors (ExpressEditors), toolbars/Ribbon/status bar (ExpressBars), grouped navigation bars (ExpressNavBar), dockable panels (ExpressDockingLibrary), adaptive form layout (ExpressLayoutControl), tabbed pages (ExpressPageControl), tile dashboards (ExpressTileControl), cross-cutting appearance customization (skins, palettes, high DPI), Icon Library icons for Ribbons/toolbars/buttons (find and embed SVG icons in .dfm files), data grids (ExpressQuantumGrid), tree lists (ExpressQuantumTreeList), vertical/property grids (ExpressVerticalGrid), pivot/cross-tab grids (ExpressPivotGrid), the shared unbound/provider/server-mode data-binding layer (ExpressDataController), reports with the web-based Report Viewer/Designer (ExpressReports), and BI dashboards with the web-based Dashboard Viewer/Designer (ExpressDashboards).",
+          "version": "1.8.0",
           "lastReviewed": null,
           "shape": "mixed"
         },
@@ -1198,6 +1210,13 @@
             "TdxBackendInMemoryJSONConnection",
             "TdxBackendDataSetJSONConnection",
             "WebView2",
+            "dashboards",
+            "BI dashboard",
+            "dashboard viewer",
+            "dashboard designer",
+            "ExpressDashboards",
+            "TdxDashboardControl",
+            "TdxDashboard",
             "skills"
           ],
           "license": "MIT",
@@ -1207,8 +1226,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+        "default_sha": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
         "tags": [
+          "1.8.0",
           "1.7.0",
           "1.6.0",
           "1.5.0",
@@ -1229,9 +1249,9 @@
           "adoption": 5,
           "license": 10,
           "license_name": "MIT",
-          "stars": 69,
+          "stars": 70,
           "contributors": 2,
-          "last_commit": "2026-11-11T06:41:45Z",
+          "last_commit": "2026-11-24T10:34:48Z",
           "archived": false
         }
       }
@@ -1240,14 +1260,14 @@
       "name": "dx-winforms",
       "shape": "mixed",
       "source_path": "plugins/dx-winforms",
-      "source_url": "https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-winforms",
+      "source_url": "https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-winforms",
       "readme_excerpt": "This plugin contains AI agent skills for [DevExpress WinForms Controls](https://www.devexpress.com/products/net/controls/winforms/) (Windows Forms controls for .NET 8+ and .NET Framework 4.6.2+).",
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
           "name": "dx-winforms",
           "description": "DevExpress WinForms skills: Data Grid, Tree List, Pivot Grid, Property Grid, Charts, Scheduler, AI Chat, Data Editors, Loading Indicators, Layout Management, Ribbon and Bars, Accordion, Tab Control, MVVM Framework.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "license": "MIT",
           "author": {
             "name": "DevExpress",
@@ -1278,7 +1298,7 @@
         "standard": {
           "name": "dx-winforms",
           "description": "DevExpress WinForms skills: Data Grid, Tree List, Pivot Grid, Property Grid, Charts, Scheduler, AI Chat, Data Editors, Loading Indicators, Layout Management, Ribbon and Bars, Accordion, Tab Control, MVVM Framework.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "lastReviewed": null,
           "shape": "mixed"
         },
@@ -1307,8 +1327,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+        "default_sha": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
         "tags": [
+          "1.8.0",
           "1.7.0",
           "1.6.0",
           "1.5.0",
@@ -1329,9 +1350,9 @@
           "adoption": 5,
           "license": 10,
           "license_name": "MIT",
-          "stars": 69,
+          "stars": 70,
           "contributors": 2,
-          "last_commit": "2026-11-11T06:41:45Z",
+          "last_commit": "2026-11-24T10:34:48Z",
           "archived": false
         }
       }
@@ -1340,14 +1361,14 @@
       "name": "dx-wpf",
       "shape": "mixed",
       "source_path": "plugins/dx-wpf",
-      "source_url": "https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-wpf",
+      "source_url": "https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-wpf",
       "readme_excerpt": "This plugin contains AI agent skills for [DevExpress WPF Controls](https://www.devexpress.com/products/net/controls/wpf/) (Windows Presentation Foundation controls and frameworks for .NET 8+ and .NET ",
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
           "name": "dx-wpf",
           "description": "DevExpress WPF skills: Data Grid, Tree List, Pivot Grid, Scheduler, Charts, Tab Control, Ribbon and Bars, MVVM Framework, Property Grid, Data Editors, Layout Management, Loading Indicators, Accordion, AI Chat Control, Grid Data Source Advisor, Dependency Injection (adding Microsoft.Extensions.DependencyInjection to an existing app), Theme Customization (appearance, templates, and theme-resource overrides), and Screen from Screenshot (building a DevExpress WPF screen from a screenshot, mockup, or Figma frame).",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "license": "MIT",
           "author": {
             "name": "DevExpress",
@@ -1382,7 +1403,7 @@
         "standard": {
           "name": "dx-wpf",
           "description": "DevExpress WPF skills: Data Grid, Tree List, Pivot Grid, Scheduler, Charts, Tab Control, Ribbon and Bars, MVVM Framework, Property Grid, Data Editors, Layout Management, Loading Indicators, Accordion, AI Chat Control, Grid Data Source Advisor, Dependency Injection (adding Microsoft.Extensions.DependencyInjection to an existing app), Theme Customization (appearance, templates, and theme-resource overrides), and Screen from Screenshot (building a DevExpress WPF screen from a screenshot, mockup, or Figma frame).",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "lastReviewed": null,
           "shape": "mixed"
         },
@@ -1415,8 +1436,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+        "default_sha": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
         "tags": [
+          "1.8.0",
           "1.7.0",
           "1.6.0",
           "1.5.0",
@@ -1437,9 +1459,9 @@
           "adoption": 5,
           "license": 10,
           "license_name": "MIT",
-          "stars": 69,
+          "stars": 70,
           "contributors": 2,
-          "last_commit": "2026-11-11T06:41:45Z",
+          "last_commit": "2026-11-24T10:34:48Z",
           "archived": false
         }
       }
@@ -1448,14 +1470,14 @@
       "name": "dx-xaf",
       "shape": "mixed",
       "source_path": "plugins/dx-xaf",
-      "source_url": "https://github.com/DevExpress/agent-skills/tree/07b553f1ff51b703e24498d0f836aeb2bd42a49e/plugins/dx-xaf",
+      "source_url": "https://github.com/DevExpress/agent-skills/tree/b6d1f053ada41ec61a9e10911eaaa2ac5baee572/plugins/dx-xaf",
       "readme_excerpt": "AI agent skills for [DevExpress XAF](https://www.devexpress.com/products/net/application_framework/) (Cross-Platform .NET App UI). XAF is an ORM-based .NET Application Framework designed to help you d",
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
           "name": "dx-xaf",
           "description": "DevExpress XAF (eXpressApp Framework) skills: business model, business logic, controllers, views, editors, filtering, appearance, validation, security, reports, and performance for EF Core and XPO.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "license": "MIT",
           "author": {
             "name": "DevExpress",
@@ -1489,7 +1511,7 @@
         "standard": {
           "name": "dx-xaf",
           "description": "DevExpress XAF (eXpressApp Framework) skills: business model, business logic, controllers, views, editors, filtering, appearance, validation, security, reports, and performance for EF Core and XPO.",
-          "version": "1.7.0",
+          "version": "1.8.0",
           "lastReviewed": null,
           "shape": "mixed"
         },
@@ -1521,8 +1543,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "07b553f1ff51b703e24498d0f836aeb2bd42a49e",
+        "default_sha": "b6d1f053ada41ec61a9e10911eaaa2ac5baee572",
         "tags": [
+          "1.8.0",
           "1.7.0",
           "1.6.0",
           "1.5.0",
@@ -1543,9 +1566,9 @@
           "adoption": 5,
           "license": 10,
           "license_name": "MIT",
-          "stars": 69,
+          "stars": 70,
           "contributors": 2,
-          "last_commit": "2026-11-11T06:41:45Z",
+          "last_commit": "2026-11-24T10:34:48Z",
           "archived": false
         }
       }
@@ -1559,9 +1582,9 @@
       "adoption": 5,
       "license": 10,
       "license_name": "MIT",
-      "stars": 69,
+      "stars": 70,
       "contributors": 2,
-      "last_commit": "2026-11-11T06:41:45Z",
+      "last_commit": "2026-11-24T10:34:48Z",
       "archived": false
     }
   }

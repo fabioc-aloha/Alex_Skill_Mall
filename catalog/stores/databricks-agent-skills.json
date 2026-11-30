@@ -1,19 +1,19 @@
 {
   "store": "databricks-agent-skills",
   "source_repo": "https://github.com/databricks/databricks-agent-skills.git",
-  "generated_at": "2026-11-23T22:22:07.841Z",
-  "scanned_ref": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+  "generated_at": "2026-11-30T23:53:21.133Z",
+  "scanned_ref": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
   "provenance": false,
   "tier": "databricks-official",
   "license": null,
   "reference_only": false,
-  "plugin_count": 42,
+  "plugin_count": 41,
   "plugins": [
     {
       "name": "databricks-ai-functions",
       "shape": "mixed",
       "source_path": "skills/databricks-ai-functions",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-ai-functions",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-ai-functions",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -46,8 +46,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -120,9 +122,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -131,7 +133,7 @@
       "name": "databricks-ai-runtime",
       "shape": "mixed",
       "source_path": "skills/databricks-ai-runtime",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-ai-runtime",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-ai-runtime",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -140,7 +142,8 @@
           "description": "Databricks AI Runtime, the `databricks air` CLI commands for submitting and managing GPU training workloads on Databricks serverless compute. Use for: writing and submitting `databricks air` workload YAML, choosing an accelerator type and Python environment, reading Unity Catalog tables as training data with UCDataset, passing hyperparameters and secrets, configuring retries, checking run status, listing/cancelling runs, streaming a run's logs and watching its progress, debugging failed runs, GPU pools, multi-container workloads, custom Docker image setup, and converting a workload to a Databricks Asset Bundle.",
           "compatibility": "Requires Databricks CLI 1.18.0 or newer for the air command. Flattened code_source, multi-container workloads, and workspace-validated dry runs require CLI 1.20.0 or newer; older CLIs can use the nested snapshot format documented below. Listing the accelerator types available in your workspace requires CLI 1.23.0 or newer. See the [AI Runtime CLI setup guide](https://docs.databricks.com/aws/en/machine-learning/ai-runtime/connecting/cli).",
           "metadata": {
-            "version": "0.3.1"
+            "version": "0.3.1",
+            "cli_command_groups": "air"
           }
         },
         "standard": {
@@ -163,8 +166,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -237,9 +242,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -248,7 +253,7 @@
       "name": "databricks-aibi-dashboards",
       "shape": "mixed",
       "source_path": "skills/databricks-aibi-dashboards",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-aibi-dashboards",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-aibi-dashboards",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -281,8 +286,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -355,9 +362,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -366,7 +373,7 @@
       "name": "databricks-app-design",
       "shape": "mixed",
       "source_path": "skills/databricks-app-design",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-app-design",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-app-design",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -398,8 +405,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -472,9 +481,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -483,7 +492,7 @@
       "name": "databricks-apps",
       "shape": "mixed",
       "source_path": "skills/databricks-apps",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-apps",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-apps",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -492,7 +501,7 @@
           "description": "Build apps on Databricks Apps platform. Use when asked to create data apps, analytics tools, or custom interactive visualizations. A plain \"create a dashboard\" request means a managed AI/BI (Lakeview) dashboard → use databricks-aibi-dashboards, not this skill. Evaluates data access patterns (analytics vs Lakebase synced tables) before scaffolding. Invoke BEFORE starting implementation.",
           "compatibility": "Requires databricks CLI (>= v0.294.0)",
           "metadata": {
-            "version": "0.1.4"
+            "version": "0.1.6"
           },
           "parent": "databricks-core"
         },
@@ -516,8 +525,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -590,9 +601,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -601,7 +612,7 @@
       "name": "databricks-apps-python",
       "shape": "mixed",
       "source_path": "skills/databricks-apps-python",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-apps-python",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-apps-python",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -634,8 +645,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -708,9 +721,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -719,7 +732,7 @@
       "name": "databricks-core",
       "shape": "mixed",
       "source_path": "skills/databricks-core",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-core",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-core",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -728,7 +741,7 @@
           "description": "Databricks CLI operations and the parent/entry-point skill for Databricks CLI use: authentication, profile selection, and bundles. Load this first for CLI, auth, profile, and bundle tasks, then load the matching product skill. For finding or exploring data, answering questions about the data, or generating SQL, load the databricks-data-discovery skill (it routes to Genie One). Contains up-to-date guidelines for Databricks-related CLI tasks.",
           "compatibility": "Requires databricks CLI (>= v1.0.0)",
           "metadata": {
-            "version": "0.2.0"
+            "version": "0.2.2"
           }
         },
         "standard": {
@@ -751,8 +764,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -825,9 +840,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -836,17 +851,20 @@
       "name": "databricks-dabs",
       "shape": "mixed",
       "source_path": "skills/databricks-dabs",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-dabs",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-dabs",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
         "raw": {
           "name": "databricks-dabs",
-          "description": "Create, configure, validate, deploy, run, and manage Declarative Automation Bundles (DABs, formerly Databricks Asset Bundles). Use when working with Databricks resources via DABs including dashboards, jobs, pipelines, alerts, volumes, and apps."
+          "description": "Create, configure, validate, deploy, run, and manage Declarative Automation Bundles (DABs, formerly Databricks Asset Bundles). Use when working with Databricks resources via DABs including dashboards, jobs, pipelines, alerts, volumes, and apps. Use whenever you read or edit a databricks.yml, or fix bundle validate or deploy errors (for example resource name conflicts between users in a shared workspace).",
+          "metadata": {
+            "cli_command_groups": "bundle"
+          }
         },
         "standard": {
           "name": "databricks-dabs",
-          "description": "Create, configure, validate, deploy, run, and manage Declarative Automation Bundles (DABs, formerly Databricks Asset Bundles). Use when working with Databricks resources via DABs including dashboards, jobs, pipelines, alerts, volumes, and apps.",
+          "description": "Create, configure, validate, deploy, run, and manage Declarative Automation Bundles (DABs, formerly Databricks Asset Bundles). Use when working with Databricks resources via DABs including dashboards, jobs, pipelines, alerts, volumes, and apps. Use whenever you read or edit a databricks.yml, or fix bundle validate or deploy errors (for example resource name conflicts between users in a shared workspace).",
           "version": null,
           "lastReviewed": null,
           "shape": "mixed"
@@ -864,8 +882,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -938,9 +958,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -949,7 +969,7 @@
       "name": "databricks-data-discovery",
       "shape": "mixed",
       "source_path": "skills/databricks-data-discovery",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-data-discovery",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-data-discovery",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -958,7 +978,7 @@
           "description": "Discover, explore, and query Databricks data via Genie — the CLI equivalent of the Genie One MCP. MUST be invoked whenever the user asks to find or locate data ('what tables are in X', 'where does X live', 'which catalog/schema has Y'), answer a natural-language question about the data, or write a SQL query.",
           "compatibility": "Requires databricks CLI >= v1.9.0 for `databricks genie ask` (older CLIs fall back to the deprecated `databricks experimental genie ask` alias)",
           "metadata": {
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           "parent": "databricks-core"
         },
@@ -982,8 +1002,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -1056,9 +1078,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -1067,7 +1089,7 @@
       "name": "databricks-dbsql",
       "shape": "mixed",
       "source_path": "skills/databricks-dbsql",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-dbsql",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-dbsql",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1100,8 +1122,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -1174,9 +1198,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -1185,7 +1209,7 @@
       "name": "databricks-docs",
       "shape": "mixed",
       "source_path": "skills/databricks-docs",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-docs",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-docs",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1218,8 +1242,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -1292,9 +1318,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -1303,7 +1329,7 @@
       "name": "databricks-execution-compute",
       "shape": "mixed",
       "source_path": "skills/databricks-execution-compute",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-execution-compute",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-execution-compute",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1336,8 +1362,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -1410,9 +1438,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -1421,7 +1449,7 @@
       "name": "databricks-genie-agents",
       "shape": "mixed",
       "source_path": "skills/databricks-genie-agents",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-genie-agents",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-genie-agents",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1453,8 +1481,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -1527,9 +1557,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -1538,7 +1568,7 @@
       "name": "databricks-iceberg",
       "shape": "mixed",
       "source_path": "skills/databricks-iceberg",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-iceberg",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-iceberg",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1571,8 +1601,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -1645,9 +1677,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -1656,7 +1688,7 @@
       "name": "databricks-jobs",
       "shape": "mixed",
       "source_path": "skills/databricks-jobs",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-jobs",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-jobs",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1689,8 +1721,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -1763,9 +1797,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -1774,7 +1808,7 @@
       "name": "databricks-lakebase",
       "shape": "mixed",
       "source_path": "skills/databricks-lakebase",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-lakebase",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-lakebase",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1807,8 +1841,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -1881,9 +1917,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -1892,7 +1928,7 @@
       "name": "databricks-lakeflow-connect",
       "shape": "mixed",
       "source_path": "skills/databricks-lakeflow-connect",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-lakeflow-connect",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-lakeflow-connect",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1925,8 +1961,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -1999,9 +2037,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -2010,7 +2048,7 @@
       "name": "databricks-lakeflow-connect-saas",
       "shape": "mixed",
       "source_path": "skills/databricks-lakeflow-connect-saas",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-lakeflow-connect-saas",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-lakeflow-connect-saas",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -2043,8 +2081,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -2117,126 +2157,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
-          "archived": false
-        }
-      }
-    },
-    {
-      "name": "databricks-lakehouse-mcp",
-      "shape": "mixed",
-      "source_path": "skills/databricks-lakehouse-mcp",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-lakehouse-mcp",
-      "readme_excerpt": null,
-      "frontmatter": {
-        "kind": "skill-md",
-        "raw": {
-          "name": "databricks-lakehouse-mcp",
-          "description": "Discover, connect to, or recover the hosted Databricks Lakehouse MCP (system.ai.lakehouse), then load its guidance for inspecting, editing, running, and reading results from Databricks notebooks. Use for notebook work in a Databricks workspace or when the user asks to set up the Lakehouse MCP.",
-          "metadata": {
-            "version": "0.1.0"
-          },
-          "parent": "databricks-core"
-        },
-        "standard": {
-          "name": "databricks-lakehouse-mcp",
-          "description": "Discover, connect to, or recover the hosted Databricks Lakehouse MCP (system.ai.lakehouse), then load its guidance for inspecting, editing, running, and reading results from Databricks notebooks. Use for notebook work in a Databricks workspace or when the user asks to set up the Lakehouse MCP.",
-          "version": null,
-          "lastReviewed": null,
-          "shape": "mixed"
-        },
-        "extended": {
-          "applyTo": null,
-          "tools": null,
-          "mode": null,
-          "category": null,
-          "tags": null,
-          "license": null,
-          "requires": null,
-          "author": null
-        }
-      },
-      "available_refs": {
-        "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
-        "tags": [
-          "v0.2.53",
-          "v0.2.52",
-          "v0.2.51",
-          "v0.2.50",
-          "v0.2.49",
-          "v0.2.48",
-          "v0.2.47",
-          "v0.2.46",
-          "v0.2.45",
-          "v0.2.44",
-          "v0.2.43",
-          "v0.2.42",
-          "v0.2.41",
-          "v0.2.40",
-          "v0.2.39",
-          "v0.2.38",
-          "v0.2.37",
-          "v0.2.36",
-          "v0.2.35",
-          "v0.2.34",
-          "v0.2.32",
-          "v0.2.31",
-          "v0.2.30",
-          "v0.2.29",
-          "v0.2.28",
-          "v0.2.27",
-          "v0.2.26",
-          "v0.2.25",
-          "v0.2.24",
-          "v0.2.23",
-          "v0.2.22",
-          "v0.2.21",
-          "v0.2.20",
-          "v0.2.19",
-          "v0.2.18",
-          "v0.2.17",
-          "v0.2.16",
-          "v0.2.15",
-          "v0.2.14",
-          "v0.2.13",
-          "v0.2.12",
-          "v0.2.11",
-          "v0.2.10",
-          "v0.2.9",
-          "v0.2.8",
-          "v0.2.7",
-          "v0.2.6",
-          "v0.2.5",
-          "v0.2.4",
-          "v0.2.3",
-          "v0.2.2",
-          "v0.2.1",
-          "v0.2.0",
-          "v0.1.5",
-          "v0.1.4",
-          "v0.1.3",
-          "v0.1.2",
-          "v0.1.1",
-          "v0.1.0"
-        ]
-      },
-      "trust_score": 27,
-      "trust_signals": {
-        "store": 22,
-        "frontmatter": 5,
-        "readme": 0,
-        "store_breakdown": {
-          "provenance": 0,
-          "maintenance": 15,
-          "adoption": 7,
-          "license": 0,
-          "license_name": "NOASSERTION",
-          "stars": 409,
-          "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -2245,7 +2168,7 @@
       "name": "databricks-metric-views",
       "shape": "mixed",
       "source_path": "skills/databricks-metric-views",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-metric-views",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-metric-views",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -2254,7 +2177,7 @@
           "description": "Unity Catalog metric views: define, create, query, and manage governed business metrics in YAML. Use when building standardized KPIs, revenue metrics, order analytics, or any reusable business metrics that need consistent definitions across teams and tools.",
           "compatibility": "Requires databricks CLI (>= v1.0.0)",
           "metadata": {
-            "version": "0.1.0"
+            "version": "0.1.1"
           },
           "parent": "databricks-core"
         },
@@ -2278,8 +2201,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -2352,9 +2277,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -2363,22 +2288,22 @@
       "name": "databricks-ml-training",
       "shape": "mixed",
       "source_path": "skills/databricks-ml-training",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-ml-training",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-ml-training",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
         "raw": {
           "name": "databricks-ml-training",
-          "description": "Train ML models on Databricks. Use for: classification/regression/deep-learning (XGBoost, scikit-learn, LightGBM, PyTorch) with Optuna, @prod/@challenger aliases, batch scoring (spark_udf for plain models, fe.score_batch for feature-store-backed), custom PyFunc, custom ResponsesAgent (LangGraph + UC Function/Vector Search); UC feature tables + FeatureLookup + point-in-time joins + Lakebase online store; declarative Feature Views (create_feature, DeltaTableSource, RollingWindow/SlidingWindow/TumblingWindow, materialize_features, streaming Kafka features). NOT for: endpoint ops (databricks-model-serving), MLflow evaluation (databricks-mlflow-evaluation).",
+          "description": "Train ML models on Databricks. Use for: classification/regression/deep-learning (XGBoost, scikit-learn, LightGBM, PyTorch) with Optuna, @prod/@challenger aliases, batch scoring (spark_udf for plain models, fe.score_batch for Feature Views-backed), custom PyFunc, custom ResponsesAgent (LangGraph + UC Function/Vector Search); feature engineering with Feature Views (Feature, create_feature, DeltaTableSource/SdpSource/StreamSource/RequestSource, RollingWindow/SawtoothWindow/SlidingWindow/TumblingWindow, compute_features, point-in-time create_training_set, materialize_features to offline Delta + Lakebase online store, streaming features, Feature Serving). NOT for: endpoint ops (databricks-model-serving), MLflow evaluation (databricks-mlflow-evaluation).",
           "compatibility": "Requires databricks CLI (>= v0.294.0)",
           "metadata": {
-            "version": "0.1.0"
+            "version": "0.2.0"
           },
           "parent": "databricks-core"
         },
         "standard": {
           "name": "databricks-ml-training",
-          "description": "Train ML models on Databricks. Use for: classification/regression/deep-learning (XGBoost, scikit-learn, LightGBM, PyTorch) with Optuna, @prod/@challenger aliases, batch scoring (spark_udf for plain models, fe.score_batch for feature-store-backed), custom PyFunc, custom ResponsesAgent (LangGraph + UC Function/Vector Search); UC feature tables + FeatureLookup + point-in-time joins + Lakebase online store; declarative Feature Views (create_feature, DeltaTableSource, RollingWindow/SlidingWindow/TumblingWindow, materialize_features, streaming Kafka features). NOT for: endpoint ops (databricks-model-serving), MLflow evaluation (databricks-mlflow-evaluation).",
+          "description": "Train ML models on Databricks. Use for: classification/regression/deep-learning (XGBoost, scikit-learn, LightGBM, PyTorch) with Optuna, @prod/@challenger aliases, batch scoring (spark_udf for plain models, fe.score_batch for Feature Views-backed), custom PyFunc, custom ResponsesAgent (LangGraph + UC Function/Vector Search); feature engineering with Feature Views (Feature, create_feature, DeltaTableSource/SdpSource/StreamSource/RequestSource, RollingWindow/SawtoothWindow/SlidingWindow/TumblingWindow, compute_features, point-in-time create_training_set, materialize_features to offline Delta + Lakebase online store, streaming features, Feature Serving). NOT for: endpoint ops (databricks-model-serving), MLflow evaluation (databricks-mlflow-evaluation).",
           "version": null,
           "lastReviewed": null,
           "shape": "mixed"
@@ -2396,8 +2321,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -2470,9 +2397,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -2481,7 +2408,7 @@
       "name": "databricks-mlflow-evaluation",
       "shape": "mixed",
       "source_path": "skills/databricks-mlflow-evaluation",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-mlflow-evaluation",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-mlflow-evaluation",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -2514,8 +2441,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -2588,9 +2517,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -2599,7 +2528,7 @@
       "name": "databricks-mlflow-tracing",
       "shape": "mixed",
       "source_path": "skills/databricks-mlflow-tracing",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-mlflow-tracing",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-mlflow-tracing",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -2631,8 +2560,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -2705,9 +2636,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -2716,7 +2647,7 @@
       "name": "databricks-model-serving",
       "shape": "mixed",
       "source_path": "skills/databricks-model-serving",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-model-serving",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-model-serving",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -2749,8 +2680,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -2823,9 +2756,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -2834,7 +2767,7 @@
       "name": "databricks-pipelines",
       "shape": "mixed",
       "source_path": "skills/databricks-pipelines",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-pipelines",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-pipelines",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -2867,8 +2800,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -2941,9 +2876,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -2952,7 +2887,7 @@
       "name": "databricks-python-sdk",
       "shape": "mixed",
       "source_path": "skills/databricks-python-sdk",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-python-sdk",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-python-sdk",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -2985,8 +2920,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -3059,9 +2996,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -3070,7 +3007,7 @@
       "name": "databricks-sandbox",
       "shape": "mixed",
       "source_path": "skills/databricks-sandbox",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-sandbox",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-sandbox",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -3103,8 +3040,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -3177,9 +3116,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -3188,7 +3127,7 @@
       "name": "databricks-serverless",
       "shape": "mixed",
       "source_path": "skills/databricks-serverless",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-serverless",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-serverless",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -3221,8 +3160,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -3295,9 +3236,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -3306,7 +3247,7 @@
       "name": "databricks-serverless-migration",
       "shape": "mixed",
       "source_path": "skills/databricks-serverless-migration",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-serverless-migration",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-serverless-migration",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -3339,8 +3280,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -3413,9 +3356,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -3424,7 +3367,7 @@
       "name": "databricks-serverless-migration-api",
       "shape": "mixed",
       "source_path": "skills/databricks-serverless-migration-api",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-serverless-migration-api",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-serverless-migration-api",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -3433,7 +3376,8 @@
           "description": "Migrate Databricks jobs to serverless through the Compute Migrations API and CLI, then track, review, and approve each migration. Use for automated job migrations managed by this service, scripts that start and track migrations, requests to inspect, revise, approve, or cancel migrations, and finding migration backups. For direct code or notebook edits and compatibility analysis, use databricks-serverless-migration.",
           "compatibility": "Requires databricks CLI (>= v1.24.0) with the compute-migrations command group",
           "metadata": {
-            "version": "0.1.0"
+            "version": "0.1.0",
+            "cli_command_groups": "compute-migrations"
           },
           "parent": "databricks-core"
         },
@@ -3457,8 +3401,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -3531,9 +3477,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -3542,7 +3488,7 @@
       "name": "databricks-setup-local",
       "shape": "mixed",
       "source_path": "skills/databricks-setup-local",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-setup-local",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-setup-local",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -3551,7 +3497,8 @@
           "description": "Previews, provisions, or diagnoses a uv-managed local Python .venv with `databricks environments setup-local`. Use when the user wants to set up or fix one for Databricks Connect, cluster or serverless compute, `--job-task`, or a bundle target, or when setup-local fails.",
           "compatibility": "Requires databricks CLI (>= v1.16.0) and uv",
           "metadata": {
-            "version": "0.1.0"
+            "version": "0.1.0",
+            "cli_command_groups": "environments"
           },
           "parent": "databricks-core"
         },
@@ -3575,8 +3522,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -3649,9 +3598,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -3660,7 +3609,7 @@
       "name": "databricks-spark-structured-streaming",
       "shape": "mixed",
       "source_path": "skills/databricks-spark-structured-streaming",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-spark-structured-streaming",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-spark-structured-streaming",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -3693,8 +3642,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -3767,9 +3718,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -3778,7 +3729,7 @@
       "name": "databricks-synthetic-data-gen",
       "shape": "mixed",
       "source_path": "skills/databricks-synthetic-data-gen",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-synthetic-data-gen",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-synthetic-data-gen",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -3811,8 +3762,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -3885,9 +3838,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -3896,7 +3849,7 @@
       "name": "databricks-unity-catalog",
       "shape": "mixed",
       "source_path": "skills/databricks-unity-catalog",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-unity-catalog",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-unity-catalog",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -3905,7 +3858,7 @@
           "description": "Unity Catalog governance, access control, and observability. Use to grant or revoke access (GRANT/REVOKE), reason about the privilege model and ownership, set up row-level security and column masks, create external locations and storage credentials, define catalogs/schemas/tables/volumes, answer \"who can read this table\", query system tables (audit, lineage, billing), work with volume files in /Volumes/, and set up connection passwords (secret scopes, Azure Key Vault, AWS Secrets Manager).",
           "compatibility": "Requires databricks CLI (>= v1.0.0)",
           "metadata": {
-            "version": "0.4.0"
+            "version": "0.4.2"
           },
           "parent": "databricks-core"
         },
@@ -3929,8 +3882,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -4003,9 +3958,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -4014,7 +3969,7 @@
       "name": "databricks-unity-gateway",
       "shape": "mixed",
       "source_path": "skills/databricks-unity-gateway",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-unity-gateway",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-unity-gateway",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -4047,8 +4002,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -4121,9 +4078,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -4132,7 +4089,7 @@
       "name": "databricks-unstructured-pdf-generation",
       "shape": "mixed",
       "source_path": "skills/databricks-unstructured-pdf-generation",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-unstructured-pdf-generation",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-unstructured-pdf-generation",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -4165,8 +4122,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -4239,9 +4198,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -4250,7 +4209,7 @@
       "name": "databricks-vector-search",
       "shape": "mixed",
       "source_path": "skills/databricks-vector-search",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-vector-search",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-vector-search",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -4283,8 +4242,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -4357,9 +4318,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -4368,7 +4329,7 @@
       "name": "databricks-zerobus-ingest",
       "shape": "mixed",
       "source_path": "skills/databricks-zerobus-ingest",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/skills/databricks-zerobus-ingest",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/skills/databricks-zerobus-ingest",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -4401,8 +4362,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -4475,9 +4438,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -4486,7 +4449,7 @@
       "name": "experimental",
       "shape": "unknown",
       "source_path": "experimental",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/experimental",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/experimental",
       "readme_excerpt": "> ⚠️ **Experimental: best-effort, not officially supported**",
       "frontmatter": {
         "kind": "none",
@@ -4511,8 +4474,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -4585,9 +4550,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -4596,7 +4561,7 @@
       "name": "hooks",
       "shape": "hook",
       "source_path": "hooks",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/hooks",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/hooks",
       "readme_excerpt": "Three hooks make sure Databricks work flows through the skills. All are",
       "frontmatter": {
         "kind": "none",
@@ -4621,8 +4586,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -4695,9 +4662,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -4706,7 +4673,7 @@
       "name": "metaplugin",
       "shape": "unknown",
       "source_path": "metaplugin",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/metaplugin",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/metaplugin",
       "readme_excerpt": "`plugin.meta.json` in this folder is the **single source of truth** for the",
       "frontmatter": {
         "kind": "none",
@@ -4731,8 +4698,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -4805,9 +4774,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -4816,14 +4785,14 @@
       "name": "rules",
       "shape": "unknown",
       "source_path": "rules",
-      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4/rules",
-      "readme_excerpt": "`databricks-routing.mdc` in this directory is generated from",
+      "source_url": "https://github.com/databricks/databricks-agent-skills/tree/0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2/rules",
+      "readme_excerpt": "`databricks-routing.mdc` in this directory is generated, together with the",
       "frontmatter": {
         "kind": "none",
         "raw": {},
         "standard": {
           "name": "rules",
-          "description": "`databricks-routing.mdc` in this directory is generated from",
+          "description": "`databricks-routing.mdc` in this directory is generated, together with the",
           "version": null,
           "lastReviewed": null,
           "shape": "unknown"
@@ -4841,8 +4810,10 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "5ecd4e16f9fdaab05f25b1ee8f0364a3623baac4",
+        "default_sha": "0580c6855c5f2d86f916b147f1bb0d7eb1cb15f2",
         "tags": [
+          "v0.2.56",
+          "v0.2.54",
           "v0.2.53",
           "v0.2.52",
           "v0.2.51",
@@ -4915,9 +4886,9 @@
           "adoption": 7,
           "license": 0,
           "license_name": "NOASSERTION",
-          "stars": 409,
+          "stars": 419,
           "contributors": 25,
-          "last_commit": "2026-11-23T08:32:49Z",
+          "last_commit": "2026-11-30T08:26:32Z",
           "archived": false
         }
       }
@@ -4931,9 +4902,9 @@
       "adoption": 7,
       "license": 0,
       "license_name": "NOASSERTION",
-      "stars": 409,
+      "stars": 419,
       "contributors": 25,
-      "last_commit": "2026-11-23T08:32:49Z",
+      "last_commit": "2026-11-30T08:26:32Z",
       "archived": false
     }
   }

@@ -1,8 +1,8 @@
 # libukai-awesome-agent-skills
 
 **Source:** [libukai/awesome-agent-skills](https://github.com/libukai/awesome-agent-skills)
-**Store trust:** 20/100
-**Signals:** maintenance 15 · adoption 5 · license 0 · 5231 stars · 2 contributors
+**Store trust:** 17/100
+**Signals:** maintenance 12 · adoption 5 · license 0 · 5239 stars · 2 contributors
 **Scanned ref:** `3159af9b36ed`
 
 _No plugins scanned in this store._

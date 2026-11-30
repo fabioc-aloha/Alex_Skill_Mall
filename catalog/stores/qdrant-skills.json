@@ -1,19 +1,19 @@
 {
   "store": "qdrant-skills",
   "source_repo": "https://github.com/qdrant/skills.git",
-  "generated_at": "2026-11-23T22:22:08.012Z",
-  "scanned_ref": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+  "generated_at": "2026-11-30T23:53:21.899Z",
+  "scanned_ref": "1611c064bb5274ca52ea608401a89452bdb3ab13",
   "provenance": false,
   "tier": "qdrant-official",
   "license": "Apache-2.0",
   "reference_only": false,
-  "plugin_count": 16,
+  "plugin_count": 17,
   "plugins": [
     {
       "name": "qdrant-advisor",
       "shape": "mixed",
       "source_path": "plugins/qdrant-advisor",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/plugins/qdrant-advisor",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/plugins/qdrant-advisor",
       "readme_excerpt": "Diagnose, troubleshoot, and advise on Qdrant deployments from your coding agent. The Advisor skill loads the latest official Qdrant skills live from [skills.qdrant.tech](https://skills.qdrant.tech), f",
       "frontmatter": {
         "kind": "none",
@@ -38,7 +38,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -54,9 +54,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -65,7 +65,7 @@
       "name": "qdrant-clients-sdk",
       "shape": "skill",
       "source_path": "skills/qdrant-clients-sdk",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-clients-sdk",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-clients-sdk",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -104,7 +104,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -120,9 +120,73 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
+          "archived": false
+        }
+      }
+    },
+    {
+      "name": "qdrant-cloud",
+      "shape": "skill",
+      "source_path": "skills/qdrant-cloud",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-cloud",
+      "readme_excerpt": null,
+      "frontmatter": {
+        "kind": "skill-md",
+        "raw": {
+          "name": "qdrant-cloud",
+          "description": "Guides running and managing Qdrant Managed Cloud clusters with the Qdrant Cloud MCP, the qcloud CLI, the Cloud API, and Terraform. Use when someone asks 'my Cloud cluster is unhealthy', 'check my Qdrant Cloud cluster', 'use the Cloud MCP', 'manage Qdrant Cloud from my agent', 'qcloud or Terraform', 'automate cluster creation', 'set up backups on Cloud', 'scale my Cloud cluster', 'which Cloud interface should I use', or 'CI pipeline for Qdrant Cloud'.",
+          "allowed-tools": [
+            "Read",
+            "Grep",
+            "Glob"
+          ]
+        },
+        "standard": {
+          "name": "qdrant-cloud",
+          "description": "Guides running and managing Qdrant Managed Cloud clusters with the Qdrant Cloud MCP, the qcloud CLI, the Cloud API, and Terraform. Use when someone asks 'my Cloud cluster is unhealthy', 'check my Qdrant Cloud cluster', 'use the Cloud MCP', 'manage Qdrant Cloud from my agent', 'qcloud or Terraform', 'automate cluster creation', 'set up backups on Cloud', 'scale my Cloud cluster', 'which Cloud interface should I use', or 'CI pipeline for Qdrant Cloud'.",
+          "version": null,
+          "lastReviewed": null,
+          "shape": "skill"
+        },
+        "extended": {
+          "applyTo": null,
+          "tools": [
+            "Read",
+            "Grep",
+            "Glob"
+          ],
+          "mode": null,
+          "category": null,
+          "tags": null,
+          "license": null,
+          "requires": null,
+          "author": null
+        }
+      },
+      "available_refs": {
+        "default": "main",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
+        "tags": [
+          "v0.1.0"
+        ]
+      },
+      "trust_score": 37,
+      "trust_signals": {
+        "store": 32,
+        "frontmatter": 5,
+        "readme": 0,
+        "store_breakdown": {
+          "provenance": 0,
+          "maintenance": 15,
+          "adoption": 7,
+          "license": 10,
+          "license_name": "Apache-2.0",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -131,7 +195,7 @@
       "name": "qdrant-deployment-options",
       "shape": "skill",
       "source_path": "skills/qdrant-deployment-options",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-deployment-options",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-deployment-options",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -159,7 +223,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -175,9 +239,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -186,7 +250,7 @@
       "name": "qdrant-edge",
       "shape": "skill",
       "source_path": "skills/qdrant-edge",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-edge",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-edge",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -214,7 +278,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -230,9 +294,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -241,7 +305,7 @@
       "name": "qdrant-hybrid-cloud-setup",
       "shape": "skill",
       "source_path": "skills/qdrant-hybrid-cloud-setup",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-hybrid-cloud-setup",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-hybrid-cloud-setup",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -269,7 +333,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -285,9 +349,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -296,7 +360,7 @@
       "name": "qdrant-managed-cloud-quickstart",
       "shape": "skill",
       "source_path": "skills/qdrant-managed-cloud-quickstart",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-managed-cloud-quickstart",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-managed-cloud-quickstart",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -324,7 +388,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -340,9 +404,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -351,7 +415,7 @@
       "name": "qdrant-migration-tool",
       "shape": "skill",
       "source_path": "skills/qdrant-migration-tool",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-migration-tool",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-migration-tool",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -379,7 +443,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -395,9 +459,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -406,7 +470,7 @@
       "name": "qdrant-model-migration",
       "shape": "skill",
       "source_path": "skills/qdrant-model-migration",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-model-migration",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-model-migration",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -434,7 +498,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -450,9 +514,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -461,7 +525,7 @@
       "name": "qdrant-monitoring",
       "shape": "skill",
       "source_path": "skills/qdrant-monitoring",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-monitoring",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-monitoring",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -498,7 +562,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -514,9 +578,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -525,7 +589,7 @@
       "name": "qdrant-multitenancy",
       "shape": "skill",
       "source_path": "skills/qdrant-multitenancy",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-multitenancy",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-multitenancy",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -553,7 +617,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -569,9 +633,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -580,7 +644,7 @@
       "name": "qdrant-performance-optimization",
       "shape": "skill",
       "source_path": "skills/qdrant-performance-optimization",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-performance-optimization",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-performance-optimization",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -617,7 +681,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -633,9 +697,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -644,7 +708,7 @@
       "name": "qdrant-scaling",
       "shape": "skill",
       "source_path": "skills/qdrant-scaling",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-scaling",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-scaling",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -681,7 +745,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -697,9 +761,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -708,7 +772,7 @@
       "name": "qdrant-search-quality",
       "shape": "skill",
       "source_path": "skills/qdrant-search-quality",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-search-quality",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-search-quality",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -745,7 +809,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -761,9 +825,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -772,7 +836,7 @@
       "name": "qdrant-sizing",
       "shape": "skill",
       "source_path": "skills/qdrant-sizing",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-sizing",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-sizing",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -800,7 +864,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -816,9 +880,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -827,7 +891,7 @@
       "name": "qdrant-version-upgrade",
       "shape": "skill",
       "source_path": "skills/qdrant-version-upgrade",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skills/qdrant-version-upgrade",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skills/qdrant-version-upgrade",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -855,7 +919,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -871,9 +935,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -882,7 +946,7 @@
       "name": "skill-test",
       "shape": "prompt",
       "source_path": "skill-test",
-      "source_url": "https://github.com/qdrant/skills/tree/e80a4d52201fb68ba3163f608f41e228d65fdff3/skill-test",
+      "source_url": "https://github.com/qdrant/skills/tree/1611c064bb5274ca52ea608401a89452bdb3ab13/skill-test",
       "readme_excerpt": "This repo runs an agent CLI — Claude Code or Codex — inside a fresh Docker",
       "frontmatter": {
         "kind": "none",
@@ -907,7 +971,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "e80a4d52201fb68ba3163f608f41e228d65fdff3",
+        "default_sha": "1611c064bb5274ca52ea608401a89452bdb3ab13",
         "tags": [
           "v0.1.0"
         ]
@@ -923,9 +987,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 271,
-          "contributors": 23,
-          "last_commit": "2026-11-23T20:14:08Z",
+          "stars": 270,
+          "contributors": 24,
+          "last_commit": "2026-11-30T20:14:13Z",
           "archived": false
         }
       }
@@ -939,9 +1003,9 @@
       "adoption": 7,
       "license": 10,
       "license_name": "Apache-2.0",
-      "stars": 271,
-      "contributors": 23,
-      "last_commit": "2026-11-23T20:14:08Z",
+      "stars": 270,
+      "contributors": 24,
+      "last_commit": "2026-11-30T20:14:13Z",
       "archived": false
     }
   }

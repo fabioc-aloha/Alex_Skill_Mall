@@ -1,8 +1,8 @@
 {
   "store": "elastic-agent-skills",
   "source_repo": "https://github.com/elastic/agent-skills.git",
-  "generated_at": "2026-11-09T21:15:51.708Z",
-  "scanned_ref": "9f0ab3b93e68c85869614e828465ab64f2be2cc7",
+  "generated_at": "2026-11-30T23:53:21.210Z",
+  "scanned_ref": "c0a85e3f7d409db057fece802660627cecf7022c",
   "provenance": false,
   "tier": "elastic-official",
   "license": "Apache-2.0",
@@ -13,12 +13,12 @@
       "name": "cloud",
       "shape": "skill",
       "source_path": "plugins/cloud",
-      "source_url": "https://github.com/elastic/agent-skills/tree/9f0ab3b93e68c85869614e828465ab64f2be2cc7/plugins/cloud",
+      "source_url": "https://github.com/elastic/agent-skills/tree/c0a85e3f7d409db057fece802660627cecf7022c/plugins/cloud",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
-          "version": "0.7.0",
+          "version": "0.8.0",
           "name": "cloud",
           "description": "Elastic Cloud skills - project setup, access management, network security, and Serverless project lifecycle",
           "author": {
@@ -41,7 +41,7 @@
         "standard": {
           "name": "cloud",
           "description": "Elastic Cloud skills - project setup, access management, network security, and Serverless project lifecycle",
-          "version": "0.7.0",
+          "version": "0.8.0",
           "lastReviewed": null,
           "shape": "skill"
         },
@@ -63,8 +63,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "9f0ab3b93e68c85869614e828465ab64f2be2cc7",
+        "default_sha": "c0a85e3f7d409db057fece802660627cecf7022c",
         "tags": [
+          "v0.8.0",
           "v0.7.0",
           "v0.6.0",
           "v0.4.0",
@@ -89,9 +90,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 613,
+          "stars": 615,
           "contributors": 9,
-          "last_commit": "2026-11-23T16:03:29Z",
+          "last_commit": "2026-11-30T10:40:36Z",
           "archived": false
         }
       }
@@ -100,12 +101,12 @@
       "name": "elasticsearch",
       "shape": "skill",
       "source_path": "plugins/elasticsearch",
-      "source_url": "https://github.com/elastic/agent-skills/tree/9f0ab3b93e68c85869614e828465ab64f2be2cc7/plugins/elasticsearch",
+      "source_url": "https://github.com/elastic/agent-skills/tree/c0a85e3f7d409db057fece802660627cecf7022c/plugins/elasticsearch",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
-          "version": "0.7.0",
+          "version": "0.8.0",
           "name": "elasticsearch",
           "description": "Elasticsearch skills for GitHub Copilot — translate natural language to ES|QL, ingest data, manage security (authn, authz, audit), and troubleshoot clusters.",
           "author": {
@@ -130,7 +131,7 @@
         "standard": {
           "name": "elasticsearch",
           "description": "Elasticsearch skills for GitHub Copilot — translate natural language to ES|QL, ingest data, manage security (authn, authz, audit), and troubleshoot clusters.",
-          "version": "0.7.0",
+          "version": "0.8.0",
           "lastReviewed": null,
           "shape": "skill"
         },
@@ -154,8 +155,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "9f0ab3b93e68c85869614e828465ab64f2be2cc7",
+        "default_sha": "c0a85e3f7d409db057fece802660627cecf7022c",
         "tags": [
+          "v0.8.0",
           "v0.7.0",
           "v0.6.0",
           "v0.4.0",
@@ -180,9 +182,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 613,
+          "stars": 615,
           "contributors": 9,
-          "last_commit": "2026-11-23T16:03:29Z",
+          "last_commit": "2026-11-30T10:40:36Z",
           "archived": false
         }
       }
@@ -191,12 +193,12 @@
       "name": "kibana",
       "shape": "skill",
       "source_path": "plugins/kibana",
-      "source_url": "https://github.com/elastic/agent-skills/tree/9f0ab3b93e68c85869614e828465ab64f2be2cc7/plugins/kibana",
+      "source_url": "https://github.com/elastic/agent-skills/tree/c0a85e3f7d409db057fece802660627cecf7022c/plugins/kibana",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
-          "version": "0.7.0",
+          "version": "0.8.0",
           "name": "kibana",
           "description": "Kibana skills - dashboards, alerting rules, connectors, Vega visualizations, Agent Builder, streams, and audit logging",
           "author": {
@@ -221,7 +223,7 @@
         "standard": {
           "name": "kibana",
           "description": "Kibana skills - dashboards, alerting rules, connectors, Vega visualizations, Agent Builder, streams, and audit logging",
-          "version": "0.7.0",
+          "version": "0.8.0",
           "lastReviewed": null,
           "shape": "skill"
         },
@@ -245,8 +247,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "9f0ab3b93e68c85869614e828465ab64f2be2cc7",
+        "default_sha": "c0a85e3f7d409db057fece802660627cecf7022c",
         "tags": [
+          "v0.8.0",
           "v0.7.0",
           "v0.6.0",
           "v0.4.0",
@@ -271,9 +274,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 613,
+          "stars": 615,
           "contributors": 9,
-          "last_commit": "2026-11-23T16:03:29Z",
+          "last_commit": "2026-11-30T10:40:36Z",
           "archived": false
         }
       }
@@ -282,12 +285,12 @@
       "name": "observability",
       "shape": "skill",
       "source_path": "plugins/observability",
-      "source_url": "https://github.com/elastic/agent-skills/tree/9f0ab3b93e68c85869614e828465ab64f2be2cc7/plugins/observability",
+      "source_url": "https://github.com/elastic/agent-skills/tree/c0a85e3f7d409db057fece802660627cecf7022c/plugins/observability",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
-          "version": "0.7.0",
+          "version": "0.8.0",
           "name": "observability",
           "description": "Elastic Observability skills - OpenTelemetry instrumentation and migration (.NET, Java, Python), LLM observability, log search, SLOs, and service health",
           "author": {
@@ -312,7 +315,7 @@
         "standard": {
           "name": "observability",
           "description": "Elastic Observability skills - OpenTelemetry instrumentation and migration (.NET, Java, Python), LLM observability, log search, SLOs, and service health",
-          "version": "0.7.0",
+          "version": "0.8.0",
           "lastReviewed": null,
           "shape": "skill"
         },
@@ -336,8 +339,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "9f0ab3b93e68c85869614e828465ab64f2be2cc7",
+        "default_sha": "c0a85e3f7d409db057fece802660627cecf7022c",
         "tags": [
+          "v0.8.0",
           "v0.7.0",
           "v0.6.0",
           "v0.4.0",
@@ -362,9 +366,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 613,
+          "stars": 615,
           "contributors": 9,
-          "last_commit": "2026-11-23T16:03:29Z",
+          "last_commit": "2026-11-30T10:40:36Z",
           "archived": false
         }
       }
@@ -373,12 +377,12 @@
       "name": "security",
       "shape": "skill",
       "source_path": "plugins/security",
-      "source_url": "https://github.com/elastic/agent-skills/tree/9f0ab3b93e68c85869614e828465ab64f2be2cc7/plugins/security",
+      "source_url": "https://github.com/elastic/agent-skills/tree/c0a85e3f7d409db057fece802660627cecf7022c/plugins/security",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "plugin-json",
         "raw": {
-          "version": "0.7.0",
+          "version": "0.8.0",
           "name": "security",
           "description": "Elastic Security skills - alert triage, case management, detection rule management, and sample data generation",
           "author": {
@@ -403,7 +407,7 @@
         "standard": {
           "name": "security",
           "description": "Elastic Security skills - alert triage, case management, detection rule management, and sample data generation",
-          "version": "0.7.0",
+          "version": "0.8.0",
           "lastReviewed": null,
           "shape": "skill"
         },
@@ -427,8 +431,9 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "9f0ab3b93e68c85869614e828465ab64f2be2cc7",
+        "default_sha": "c0a85e3f7d409db057fece802660627cecf7022c",
         "tags": [
+          "v0.8.0",
           "v0.7.0",
           "v0.6.0",
           "v0.4.0",
@@ -453,9 +458,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 613,
+          "stars": 615,
           "contributors": 9,
-          "last_commit": "2026-11-23T16:03:29Z",
+          "last_commit": "2026-11-30T10:40:36Z",
           "archived": false
         }
       }
@@ -469,9 +474,9 @@
       "adoption": 7,
       "license": 10,
       "license_name": "Apache-2.0",
-      "stars": 613,
+      "stars": 615,
       "contributors": 9,
-      "last_commit": "2026-11-23T16:03:29Z",
+      "last_commit": "2026-11-30T10:40:36Z",
       "archived": false
     }
   }

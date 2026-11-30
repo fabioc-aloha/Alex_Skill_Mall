@@ -1,8 +1,8 @@
 {
   "store": "mongodb-agent-skills",
   "source_repo": "https://github.com/mongodb/agent-skills.git",
-  "generated_at": "2026-11-23T22:22:07.980Z",
-  "scanned_ref": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+  "generated_at": "2026-11-30T23:53:21.613Z",
+  "scanned_ref": "967cbea1a51e6b9387304e1e88ebf57151207c70",
   "provenance": false,
   "tier": "mongodb-official",
   "license": "Apache-2.0",
@@ -13,7 +13,7 @@
       "name": "mongodb",
       "shape": "mixed",
       "source_path": "plugins/mongodb",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/plugins/mongodb",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/plugins/mongodb",
       "readme_excerpt": "For deployments you manage yourself — **Community**, **Enterprise Advanced**, a local dev container, or an Atlas cluster — this plugin connects your agent using nothing more than a connection string. ",
       "frontmatter": {
         "kind": "none",
@@ -38,7 +38,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -57,9 +57,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -68,7 +68,7 @@
       "name": "mongodb-atlas",
       "shape": "skill",
       "source_path": "plugins/mongodb-atlas",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/plugins/mongodb-atlas",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/plugins/mongodb-atlas",
       "readme_excerpt": "Connects your agent to **MongoDB Atlas** clusters through MongoDB's hosted Atlas MCP server (`https://mcp.mongodb.com/`) over OAuth — sign in with your Atlas account and skip the local setup and conne",
       "frontmatter": {
         "kind": "none",
@@ -93,7 +93,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -112,9 +112,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -123,13 +123,13 @@
       "name": "mongodb-atlas-stream-processing",
       "shape": "skill",
       "source_path": "skills/mongodb-atlas-stream-processing",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/skills/mongodb-atlas-stream-processing",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-atlas-stream-processing",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
         "raw": {
           "name": "mongodb-atlas-stream-processing",
-          "description": "Manages MongoDB Atlas Stream Processing (ASP) workflows. Handles workspace provisioning, data source/sink connections, processor lifecycle operations, debugging diagnostics, and tier sizing. Supports Kafka, Atlas clusters, S3, HTTPS, and Lambda integrations for streaming data workloads and event processing. NOT for general MongoDB queries or Atlas cluster management. Requires MongoDB MCP Server with Atlas API credentials.",
+          "description": "Manages MongoDB Atlas Stream Processing (ASP) workflows. Handles workspace provisioning, data source/sink connections, processor lifecycle operations, debugging diagnostics, and tier sizing. Supports Kafka, Atlas clusters, S3, Apache Iceberg (with Unity and Horizon catalogs), HTTPS, and Lambda integrations for streaming data workloads and event processing. NOT for general MongoDB queries or Atlas cluster management. Requires MongoDB MCP Server with Atlas API credentials.",
           "license": "Apache-2.0",
           "metadata": {
             "version": "1.1.0",
@@ -139,7 +139,7 @@
         },
         "standard": {
           "name": "mongodb-atlas-stream-processing",
-          "description": "Manages MongoDB Atlas Stream Processing (ASP) workflows. Handles workspace provisioning, data source/sink connections, processor lifecycle operations, debugging diagnostics, and tier sizing. Supports Kafka, Atlas clusters, S3, HTTPS, and Lambda integrations for streaming data workloads and event processing. NOT for general MongoDB queries or Atlas cluster management. Requires MongoDB MCP Server with Atlas API credentials.",
+          "description": "Manages MongoDB Atlas Stream Processing (ASP) workflows. Handles workspace provisioning, data source/sink connections, processor lifecycle operations, debugging diagnostics, and tier sizing. Supports Kafka, Atlas clusters, S3, Apache Iceberg (with Unity and Horizon catalogs), HTTPS, and Lambda integrations for streaming data workloads and event processing. NOT for general MongoDB queries or Atlas cluster management. Requires MongoDB MCP Server with Atlas API credentials.",
           "version": null,
           "lastReviewed": null,
           "shape": "skill"
@@ -157,7 +157,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -176,9 +176,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -187,7 +187,7 @@
       "name": "mongodb-connection",
       "shape": "skill",
       "source_path": "skills/mongodb-connection",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/skills/mongodb-connection",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-connection",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -220,7 +220,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -239,9 +239,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -250,7 +250,7 @@
       "name": "mongodb-mcp-setup",
       "shape": "skill",
       "source_path": "skills/mongodb-mcp-setup",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/skills/mongodb-mcp-setup",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-mcp-setup",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -283,7 +283,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -302,9 +302,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -313,7 +313,7 @@
       "name": "mongodb-natural-language-querying",
       "shape": "skill",
       "source_path": "skills/mongodb-natural-language-querying",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/skills/mongodb-natural-language-querying",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-natural-language-querying",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -349,7 +349,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -368,9 +368,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -379,7 +379,7 @@
       "name": "mongodb-qe-size-estimation",
       "shape": "skill",
       "source_path": "skills/mongodb-qe-size-estimation",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/skills/mongodb-qe-size-estimation",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-qe-size-estimation",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -412,7 +412,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -431,9 +431,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -442,7 +442,7 @@
       "name": "mongodb-query-optimizer",
       "shape": "skill",
       "source_path": "skills/mongodb-query-optimizer",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/skills/mongodb-query-optimizer",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-query-optimizer",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -476,7 +476,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -495,9 +495,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -506,7 +506,7 @@
       "name": "mongodb-schema-design",
       "shape": "skill",
       "source_path": "skills/mongodb-schema-design",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/skills/mongodb-schema-design",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-schema-design",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -539,7 +539,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -558,9 +558,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -569,7 +569,7 @@
       "name": "mongodb-search-and-ai",
       "shape": "skill",
       "source_path": "skills/mongodb-search-and-ai",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/skills/mongodb-search-and-ai",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-search-and-ai",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -602,7 +602,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -621,9 +621,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -632,7 +632,7 @@
       "name": "review-skill",
       "shape": "skill",
       "source_path": "tools/review-skill",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/tools/review-skill",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/tools/review-skill",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -666,7 +666,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -685,9 +685,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -696,7 +696,7 @@
       "name": "skills-boundaries",
       "shape": "unknown",
       "source_path": "testing/skills-boundaries",
-      "source_url": "https://github.com/mongodb/agent-skills/tree/180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0/testing/skills-boundaries",
+      "source_url": "https://github.com/mongodb/agent-skills/tree/967cbea1a51e6b9387304e1e88ebf57151207c70/testing/skills-boundaries",
       "readme_excerpt": "This directory contains evaluation tests to validate that skills are invoked at the correct times based on user prompts.",
       "frontmatter": {
         "kind": "none",
@@ -721,7 +721,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "180d6a3386c1d1dc44cdab300cc0f7ed0843c9e0",
+        "default_sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
         "tags": [
           "v1.2.1",
           "v1.1.0",
@@ -740,9 +740,9 @@
           "adoption": 7,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 207,
-          "contributors": 22,
-          "last_commit": "2026-11-23T20:55:22Z",
+          "stars": 210,
+          "contributors": 23,
+          "last_commit": "2026-11-30T20:45:12Z",
           "archived": false
         }
       }
@@ -756,9 +756,9 @@
       "adoption": 7,
       "license": 10,
       "license_name": "Apache-2.0",
-      "stars": 207,
-      "contributors": 22,
-      "last_commit": "2026-11-23T20:55:22Z",
+      "stars": 210,
+      "contributors": 23,
+      "last_commit": "2026-11-30T20:45:12Z",
       "archived": false
     }
   }
