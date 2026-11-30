@@ -1,19 +1,19 @@
 {
   "store": "huggingface-skills",
   "source_repo": "https://github.com/huggingface/skills.git",
-  "generated_at": "2026-11-23T22:22:07.915Z",
-  "scanned_ref": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+  "generated_at": "2026-11-30T23:53:21.346Z",
+  "scanned_ref": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
   "provenance": false,
   "tier": "huggingface-official",
   "license": "Apache-2.0",
   "reference_only": false,
-  "plugin_count": 25,
+  "plugin_count": 20,
   "plugins": [
     {
       "name": "hf-cli",
       "shape": "skill",
       "source_path": "skills/hf-cli",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/hf-cli",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/hf-cli",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -41,7 +41,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -55,9 +55,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -66,7 +66,7 @@
       "name": "hf-cloud-aws-context-discovery",
       "shape": "skill",
       "source_path": "skills/hf-cloud-aws-context-discovery",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/hf-cloud-aws-context-discovery",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/hf-cloud-aws-context-discovery",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -94,7 +94,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -108,9 +108,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -119,7 +119,7 @@
       "name": "hf-cloud-python-env-setup",
       "shape": "skill",
       "source_path": "skills/hf-cloud-python-env-setup",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/hf-cloud-python-env-setup",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/hf-cloud-python-env-setup",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -147,7 +147,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -161,9 +161,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -172,7 +172,7 @@
       "name": "hf-cloud-sagemaker-deployment-planner",
       "shape": "skill",
       "source_path": "skills/hf-cloud-sagemaker-deployment-planner",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/hf-cloud-sagemaker-deployment-planner",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/hf-cloud-sagemaker-deployment-planner",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -200,7 +200,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -214,9 +214,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -225,7 +225,7 @@
       "name": "hf-cloud-sagemaker-iam-preflight",
       "shape": "skill",
       "source_path": "skills/hf-cloud-sagemaker-iam-preflight",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/hf-cloud-sagemaker-iam-preflight",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/hf-cloud-sagemaker-iam-preflight",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -253,7 +253,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -267,9 +267,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -278,7 +278,7 @@
       "name": "hf-cloud-sagemaker-production-defaults",
       "shape": "skill",
       "source_path": "skills/hf-cloud-sagemaker-production-defaults",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/hf-cloud-sagemaker-production-defaults",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/hf-cloud-sagemaker-production-defaults",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -306,7 +306,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -320,9 +320,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -331,7 +331,7 @@
       "name": "hf-cloud-serving-image-selection",
       "shape": "skill",
       "source_path": "skills/hf-cloud-serving-image-selection",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/hf-cloud-serving-image-selection",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/hf-cloud-serving-image-selection",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -359,7 +359,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -373,9 +373,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -384,7 +384,7 @@
       "name": "hf-mem",
       "shape": "skill",
       "source_path": "skills/hf-mem",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/hf-mem",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/hf-mem",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -413,7 +413,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -427,9 +427,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -438,7 +438,7 @@
       "name": "huggingface-best",
       "shape": "skill",
       "source_path": "skills/huggingface-best",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-best",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/huggingface-best",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -466,7 +466,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -480,62 +480,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
-          "archived": false
-        }
-      }
-    },
-    {
-      "name": "huggingface-community-evals",
-      "shape": "skill",
-      "source_path": "skills/huggingface-community-evals",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-community-evals",
-      "readme_excerpt": null,
-      "frontmatter": {
-        "kind": "skill-md",
-        "raw": {
-          "name": "huggingface-community-evals",
-          "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate. Not for HF Jobs orchestration, model-card PRs, .eval_results publication, or community-evals automation."
-        },
-        "standard": {
-          "name": "huggingface-community-evals",
-          "description": "Run evaluations for Hugging Face Hub models using inspect-ai and lighteval on local hardware. Use for backend selection, local GPU evals, and choosing between vLLM / Transformers / accelerate. Not for HF Jobs orchestration, model-card PRs, .eval_results publication, or community-evals automation.",
-          "version": null,
-          "lastReviewed": null,
-          "shape": "skill"
-        },
-        "extended": {
-          "applyTo": null,
-          "tools": null,
-          "mode": null,
-          "category": null,
-          "tags": null,
-          "license": null,
-          "requires": null,
-          "author": null
-        }
-      },
-      "available_refs": {
-        "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
-        "tags": []
-      },
-      "trust_score": 40,
-      "trust_signals": {
-        "store": 35,
-        "frontmatter": 5,
-        "readme": 0,
-        "store_breakdown": {
-          "provenance": 0,
-          "maintenance": 15,
-          "adoption": 10,
-          "license": 10,
-          "license_name": "Apache-2.0",
-          "stars": 11388,
-          "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -544,7 +491,7 @@
       "name": "huggingface-datasets",
       "shape": "skill",
       "source_path": "skills/huggingface-datasets",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-datasets",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/huggingface-datasets",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -572,7 +519,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -586,9 +533,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -597,7 +544,7 @@
       "name": "huggingface-gradio",
       "shape": "skill",
       "source_path": "skills/huggingface-gradio",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-gradio",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/huggingface-gradio",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -625,7 +572,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -639,116 +586,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
-          "archived": false
-        }
-      }
-    },
-    {
-      "name": "huggingface-llm-trainer",
-      "shape": "skill",
-      "source_path": "skills/huggingface-llm-trainer",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-llm-trainer",
-      "readme_excerpt": null,
-      "frontmatter": {
-        "kind": "skill-md",
-        "raw": {
-          "name": "huggingface-llm-trainer",
-          "description": "Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsloth with Hugging Face Jobs infrastructure. Covers SFT, DPO, GRPO and reward modeling training methods, plus GGUF conversion for local deployment. Includes guidance on the TRL Jobs package, UV scripts with PEP 723 format, dataset preparation and validation, hardware selection, cost estimation, Trackio monitoring, Hub authentication, model selection/leaderboards and model persistence. Use for tasks involving cloud GPU training, GGUF conversion, or when users mention training on Hugging Face Jobs without local GPU setup.",
-          "license": "Complete terms in LICENSE.txt"
-        },
-        "standard": {
-          "name": "huggingface-llm-trainer",
-          "description": "Train or fine-tune language and vision models using TRL (Transformer Reinforcement Learning) or Unsloth with Hugging Face Jobs infrastructure. Covers SFT, DPO, GRPO and reward modeling training methods, plus GGUF conversion for local deployment. Includes guidance on the TRL Jobs package, UV scripts with PEP 723 format, dataset preparation and validation, hardware selection, cost estimation, Trackio monitoring, Hub authentication, model selection/leaderboards and model persistence. Use for tasks involving cloud GPU training, GGUF conversion, or when users mention training on Hugging Face Jobs without local GPU setup.",
-          "version": null,
-          "lastReviewed": null,
-          "shape": "skill"
-        },
-        "extended": {
-          "applyTo": null,
-          "tools": null,
-          "mode": null,
-          "category": null,
-          "tags": null,
-          "license": "Complete terms in LICENSE.txt",
-          "requires": null,
-          "author": null
-        }
-      },
-      "available_refs": {
-        "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
-        "tags": []
-      },
-      "trust_score": 40,
-      "trust_signals": {
-        "store": 35,
-        "frontmatter": 5,
-        "readme": 0,
-        "store_breakdown": {
-          "provenance": 0,
-          "maintenance": 15,
-          "adoption": 10,
-          "license": 10,
-          "license_name": "Apache-2.0",
-          "stars": 11388,
-          "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
-          "archived": false
-        }
-      }
-    },
-    {
-      "name": "huggingface-local-models",
-      "shape": "skill",
-      "source_path": "skills/huggingface-local-models",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-local-models",
-      "readme_excerpt": null,
-      "frontmatter": {
-        "kind": "skill-md",
-        "raw": {
-          "name": "huggingface-local-models",
-          "description": "Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local serving."
-        },
-        "standard": {
-          "name": "huggingface-local-models",
-          "description": "Use to select models to run locally with llama.cpp and GGUF on CPU, Mac Metal, CUDA, or ROCm. Covers finding GGUFs, quant selection, running servers, exact GGUF file lookup, conversion, and OpenAI-compatible local serving.",
-          "version": null,
-          "lastReviewed": null,
-          "shape": "skill"
-        },
-        "extended": {
-          "applyTo": null,
-          "tools": null,
-          "mode": null,
-          "category": null,
-          "tags": null,
-          "license": null,
-          "requires": null,
-          "author": null
-        }
-      },
-      "available_refs": {
-        "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
-        "tags": []
-      },
-      "trust_score": 40,
-      "trust_signals": {
-        "store": 35,
-        "frontmatter": 5,
-        "readme": 0,
-        "store_breakdown": {
-          "provenance": 0,
-          "maintenance": 15,
-          "adoption": 10,
-          "license": 10,
-          "license_name": "Apache-2.0",
-          "stars": 11388,
-          "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -757,7 +597,7 @@
       "name": "huggingface-lora-space-builder",
       "shape": "skill",
       "source_path": "skills/huggingface-lora-space-builder",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-lora-space-builder",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/huggingface-lora-space-builder",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -785,7 +625,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -799,62 +639,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
-          "archived": false
-        }
-      }
-    },
-    {
-      "name": "huggingface-paper-publisher",
-      "shape": "skill",
-      "source_path": "skills/huggingface-paper-publisher",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-paper-publisher",
-      "readme_excerpt": null,
-      "frontmatter": {
-        "kind": "skill-md",
-        "raw": {
-          "name": "huggingface-paper-publisher",
-          "description": "Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and generating professional markdown-based research articles."
-        },
-        "standard": {
-          "name": "huggingface-paper-publisher",
-          "description": "Publish and manage research papers on Hugging Face Hub. Supports creating paper pages, linking papers to models/datasets, claiming authorship, and generating professional markdown-based research articles.",
-          "version": null,
-          "lastReviewed": null,
-          "shape": "skill"
-        },
-        "extended": {
-          "applyTo": null,
-          "tools": null,
-          "mode": null,
-          "category": null,
-          "tags": null,
-          "license": null,
-          "requires": null,
-          "author": null
-        }
-      },
-      "available_refs": {
-        "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
-        "tags": []
-      },
-      "trust_score": 40,
-      "trust_signals": {
-        "store": 35,
-        "frontmatter": 5,
-        "readme": 0,
-        "store_breakdown": {
-          "provenance": 0,
-          "maintenance": 15,
-          "adoption": 10,
-          "license": 10,
-          "license_name": "Apache-2.0",
-          "stars": 11388,
-          "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -863,7 +650,7 @@
       "name": "huggingface-papers",
       "shape": "skill",
       "source_path": "skills/huggingface-papers",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-papers",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/huggingface-papers",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -891,7 +678,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -905,9 +692,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -916,7 +703,7 @@
       "name": "huggingface-spaces",
       "shape": "skill",
       "source_path": "skills/huggingface-spaces",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-spaces",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/huggingface-spaces",
       "readme_excerpt": "To add the Hugging Face Space creation skill for your agent, [Install the hf CLI](https://huggingface.co/docs/huggingface_hub/guides/cli#getting-started), login with `hf auth login` and run",
       "frontmatter": {
         "kind": "skill-md",
@@ -944,7 +731,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 45,
@@ -958,62 +745,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
-          "archived": false
-        }
-      }
-    },
-    {
-      "name": "huggingface-tool-builder",
-      "shape": "skill",
-      "source_path": "skills/huggingface-tool-builder",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-tool-builder",
-      "readme_excerpt": null,
-      "frontmatter": {
-        "kind": "skill-md",
-        "raw": {
-          "name": "huggingface-tool-builder",
-          "description": "Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combining API calls or the task will be repeated/automated. This Skill creates a reusable script to fetch, enrich or process data."
-        },
-        "standard": {
-          "name": "huggingface-tool-builder",
-          "description": "Use this skill when the user wants to build tool/scripts or achieve a task where using data from the Hugging Face API would help. This is especially useful when chaining or combining API calls or the task will be repeated/automated. This Skill creates a reusable script to fetch, enrich or process data.",
-          "version": null,
-          "lastReviewed": null,
-          "shape": "skill"
-        },
-        "extended": {
-          "applyTo": null,
-          "tools": null,
-          "mode": null,
-          "category": null,
-          "tags": null,
-          "license": null,
-          "requires": null,
-          "author": null
-        }
-      },
-      "available_refs": {
-        "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
-        "tags": []
-      },
-      "trust_score": 40,
-      "trust_signals": {
-        "store": 35,
-        "frontmatter": 5,
-        "readme": 0,
-        "store_breakdown": {
-          "provenance": 0,
-          "maintenance": 15,
-          "adoption": 10,
-          "license": 10,
-          "license_name": "Apache-2.0",
-          "stars": 11388,
-          "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -1022,7 +756,7 @@
       "name": "huggingface-trackio",
       "shape": "skill",
       "source_path": "skills/huggingface-trackio",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-trackio",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/huggingface-trackio",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1050,7 +784,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -1064,9 +798,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -1075,7 +809,7 @@
       "name": "huggingface-vision-trainer",
       "shape": "skill",
       "source_path": "skills/huggingface-vision-trainer",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-vision-trainer",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/huggingface-vision-trainer",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1103,7 +837,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -1117,9 +851,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -1128,7 +862,7 @@
       "name": "huggingface-zerogpu",
       "shape": "skill",
       "source_path": "skills/huggingface-zerogpu",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/huggingface-zerogpu",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/huggingface-zerogpu",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1156,7 +890,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -1170,9 +904,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -1181,7 +915,7 @@
       "name": "train-sentence-transformers",
       "shape": "skill",
       "source_path": "skills/train-sentence-transformers",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/train-sentence-transformers",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/train-sentence-transformers",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1209,7 +943,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -1223,9 +957,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -1234,7 +968,7 @@
       "name": "transformers-js",
       "shape": "skill",
       "source_path": "skills/transformers-js",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/transformers-js",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/transformers-js",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1270,7 +1004,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -1284,9 +1018,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -1295,7 +1029,7 @@
       "name": "trl-training",
       "shape": "skill",
       "source_path": "skills/trl-training",
-      "source_url": "https://github.com/huggingface/skills/tree/d67b12054923df5bbfa07c5ff1331412deebdf4f/skills/trl-training",
+      "source_url": "https://github.com/huggingface/skills/tree/aafb3adfb80951cc90836cc6fd17bb345aa49eef/skills/trl-training",
       "readme_excerpt": null,
       "frontmatter": {
         "kind": "skill-md",
@@ -1328,7 +1062,7 @@
       },
       "available_refs": {
         "default": "main",
-        "default_sha": "d67b12054923df5bbfa07c5ff1331412deebdf4f",
+        "default_sha": "aafb3adfb80951cc90836cc6fd17bb345aa49eef",
         "tags": []
       },
       "trust_score": 40,
@@ -1342,9 +1076,9 @@
           "adoption": 10,
           "license": 10,
           "license_name": "Apache-2.0",
-          "stars": 11388,
+          "stars": 11436,
           "contributors": 42,
-          "last_commit": "2026-11-23T15:20:48Z",
+          "last_commit": "2026-11-26T15:52:32Z",
           "archived": false
         }
       }
@@ -1358,9 +1092,9 @@
       "adoption": 10,
       "license": 10,
       "license_name": "Apache-2.0",
-      "stars": 11388,
+      "stars": 11436,
       "contributors": 42,
-      "last_commit": "2026-11-23T15:20:48Z",
+      "last_commit": "2026-11-26T15:52:32Z",
       "archived": false
     }
   }

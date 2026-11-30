@@ -1,27 +1,27 @@
 # context-engineering-kit
 
 **Source:** [NeoLabHQ/context-engineering-kit](https://github.com/NeoLabHQ/context-engineering-kit)
-**Store trust:** 32/100
-**Signals:** maintenance 12 · adoption 10 · license 10 (GPL-3.0) · 1849 stars · 9 contributors
+**Store trust:** 29/100
+**Signals:** maintenance 9 · adoption 10 · license 10 (GPL-3.0) · 1865 stars · 9 contributors
 **Scanned ref:** `23e2428e809d`
 
 ## Plugins (13)
 
 | Trust | Plugin | Shape | Version | Description |
 | ---: | --- | --- | --- | --- |
-| 42 | [`customaize-agent`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/customaize-agent) | skill | - | Framework for creating, testing, and optimizing Claude Code extensions including commands, skills, … |
-| 42 | [`ddd`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/ddd) | unknown | - | Code quality framework that embeds Clean Architecture, SOLID principles, and Domain-Driven Design p… |
-| 42 | [`docs`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/docs) | skill | - | Technical documentation management plugin that maintains living documentation throughout the develo… |
-| 42 | [`fpf`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/fpf) | mixed | - | Structured reasoning plugin that makes AI decision-making transparent and auditable through hypothe… |
-| 42 | [`git`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/git) | skill | - | Commands for streamlined Git operations including commits and pull request creation with convention… |
-| 42 | [`kaizen`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/kaizen) | skill | - | Continuous improvement framework inspired by the Toyota Production System that brings Lean manufact… |
-| 42 | [`mcp`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/mcp) | skill | - | Commands for integrating Model Context Protocol (MCP) servers with your AI-powered development work… |
-| 42 | [`reflexion`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/reflexion) | mixed | - | Self-refinement framework that introduces feedback and refinement loops to improve output quality t… |
-| 42 | [`review`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/review) | mixed | - | Comprehensive multi-agent code review system that examines code from multiple specialized perspecti… |
-| 42 | [`sadd`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/sadd) | mixed | - | Execution framework that dispatches fresh subagents for each task with quality gates between iterat… |
-| 42 | [`sdd`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/sdd) | mixed | - | Comprehensive specification-driven development workflow plugin that transforms prompts into product… |
-| 42 | [`tdd`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/tdd) | skill | - | A disciplined approach to software development that ensures every line of production code is valida… |
-| 42 | [`tech-stack`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/tech-stack) | unknown | - | Language and framework-specific best practices plugin that provides rules automatically loaded into… |
+| 39 | [`customaize-agent`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/customaize-agent) | skill | - | Framework for creating, testing, and optimizing Claude Code extensions including commands, skills, … |
+| 39 | [`ddd`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/ddd) | unknown | - | Code quality framework that embeds Clean Architecture, SOLID principles, and Domain-Driven Design p… |
+| 39 | [`docs`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/docs) | skill | - | Technical documentation management plugin that maintains living documentation throughout the develo… |
+| 39 | [`fpf`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/fpf) | mixed | - | Structured reasoning plugin that makes AI decision-making transparent and auditable through hypothe… |
+| 39 | [`git`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/git) | skill | - | Commands for streamlined Git operations including commits and pull request creation with convention… |
+| 39 | [`kaizen`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/kaizen) | skill | - | Continuous improvement framework inspired by the Toyota Production System that brings Lean manufact… |
+| 39 | [`mcp`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/mcp) | skill | - | Commands for integrating Model Context Protocol (MCP) servers with your AI-powered development work… |
+| 39 | [`reflexion`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/reflexion) | mixed | - | Self-refinement framework that introduces feedback and refinement loops to improve output quality t… |
+| 39 | [`review`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/review) | mixed | - | Comprehensive multi-agent code review system that examines code from multiple specialized perspecti… |
+| 39 | [`sadd`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/sadd) | mixed | - | Execution framework that dispatches fresh subagents for each task with quality gates between iterat… |
+| 39 | [`sdd`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/sdd) | mixed | - | Comprehensive specification-driven development workflow plugin that transforms prompts into product… |
+| 39 | [`tdd`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/tdd) | skill | - | A disciplined approach to software development that ensures every line of production code is valida… |
+| 39 | [`tech-stack`](https://github.com/NeoLabHQ/context-engineering-kit/tree/23e2428e809d77717f8acc9659c374a3a1fcb93e/plugins/tech-stack) | unknown | - | Language and framework-specific best practices plugin that provides rules automatically loaded into… |
 
 ---
-*Generated by `scripts/render-catalog.cjs` at 2026-11-23T22:22:47.594Z*
+*Generated by `scripts/render-catalog.cjs` at 2026-11-30T23:54:04.616Z*
